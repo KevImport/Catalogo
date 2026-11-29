@@ -4444,7 +4444,7 @@ const productos = [
    "3": 4.95,
      },
   imagen: "assets/img/productos/Imagen1011.jpeg",
-  stock: 10
+  stock: 7
 },
                        {
   nombre: "6338MESA DE BLOQUES DIDÁCTICA 102 PCS",
@@ -4475,5 +4475,162 @@ const productos = [
      },
   imagen: "Imagen1014.jpeg",
   stock: 1
+},
+                          {
+  nombre: "6342MINI COJÍN NAVIDEÑO",
+  categoria: "Navidad",
+  descripcion: "Dale un toque tierno y festivo a tu decoración con estos mini cojines navideños, ideales para adornar tu hogar, árbol o regalar. Medida: 15 x 15 cm.",
+  precios: {
+   "1": 2.95,
+   "3": 1.95,
+   "6": 1.75,
+   "12": 1.55,
+     },
+  imagen: "Imagen1015.jpeg",
+  stock: 18
+},
+                           {
+  nombre: "6343WAFLERA DISNEY",
+  categoria: "Hogar / Cocina",
+  descripcion: "Prepara deliciosos waffles con la divertida waflera de Mickey, ideal para disfrutar desayunos especiales y sorprender a los pequeños de la casa.",
+  precios: {
+   "1": 18.95,
+     },
+  imagen: "Imagen1016.jpeg",
+  stock: 4
+},
+                            {
+  nombre: "6344ACNE PATCH - PARCHES PARA GRANITOS",
+  categoria: "Higiene / Cuidado Personal",
+  descripcion: "Prepara deliciosos waffles con la divertida waflera de Mickey, ideal para disfrutar desayunos especiales y sorprender a los pequeños de la casa.",
+  precios: {
+   "1": 18.95,
+     },
+  imagen: "Imagen1017.jpeg",
+  stock: 85
+},
+                            {
+  nombre: "6345CARGADOR REDD 67W",
+  categoria: "Electrónica / Gadgets",
+  descripcion: "Cargador REDD de 67W y 6.20A, ideal para una carga rápida y eficiente de tus dispositivos compatibles.",
+  precios: {
+   "1": 9.90,
+     },
+  imagen: "Imagen1018.jpeg",
+  stock: 5
+},
+                            {
+  nombre: "6346MOLDE DE SILICONA",
+  categoria: "Hogar / Cocina",
+  descripcion: "Ideal para preparar chocolates, gomitas y dulces con diferentes formas, ¡perfecto para dar rienda suelta a tu creatividad! Diseño al azar.",
+  precios: {
+   "1": 2.95,
+   "3": 1.95,
+     },
+  imagen: "Imagen1019.jpeg",
+  stock: 30
+},
+                            {
+  nombre: "6347PARLANTE RGB",
+  categoria: "Electrónica / Gadgets",
+  descripcion: "Disfruta de tu música favorita con iluminación RGB multicolor y un sonido ideal para animar tus reuniones, fiestas y momentos de diversión.",
+  precios: {
+   "1": 8.95,
+     },
+  imagen: "Imagen1020.jpeg",
+  stock: 17
+},
+                             {
+  nombre: "6348PROTECTOR IMPERMEABLE",
+  categoria: "Hogar / Cocina",
+  descripcion: "Protege tu celular del agua, arena y polvo con esta práctica funda impermeable, ideal para playa, piscina y deportes acuáticos. Color al azar.",
+  precios: {
+   "1": 2.95,
+   "3": 1.95,
+   "6": 1.75,
+   "12": 1.55,
+     },
+  imagen: "Imagen1021.jpeg",
+  stock: 64
+},
+                              {
+  nombre: "6349SUPER GLUE - PEGAMENTO INSTANTÁNEO",
+  categoria: "Hogar / Cocina",
+  descripcion: "Adhesión rápida y súper fuerte, ideal para pegar porcelanato, metal, caucho, madera, plástico, cartón, cuero y mucho más. ¡Pega en segundos!",
+  precios: {
+   "1": 3.95,
+     },
+  imagen: "Imagen1022.jpeg",
+  stock: 11
+},
+                              {
+  nombre: "6350TABLET LCD 8.5 PARA DIBUJAR Y ESCRIBIR",
+  categoria: "Juguetes",
+  descripcion: "¡Diversión y creatividad sin límites! Dibuja, escribe y borra con un solo botón, ligera, portátil y sin tinta ni papel. Color al azar.",
+  precios: {
+   "1": 4.95,
+   "3": 3.95,
+   "6": 3.75,
+   "12": 3.55,
+     },
+  imagen: "Imagen1023.jpeg",
+  stock: 92
+},
+                               {
+  nombre: "6351SHAMPOO INFANTIL 300ML",
+  categoria: "Artículos para bebés",
+  descripcion: "Limpieza suave y delicada con extracto de manzanilla, fórmula hipoalergénica y sin lágrimas para cuidar el cabello de tu bebé.",
+  precios: {
+   "1": 4.95,
+   "3": 3.95,
+   "6": 3.75,
+   "12": 3.55,
+     },
+  imagen: "Imagen1024.jpeg",
+  stock: 14
+},
+                               {
+  nombre: "6352MANDIL COLOR ENTERO",
+  categoria: "Hogar / Cocina",
+  descripcion: "Mantén tu ropa limpia y luce siempre impecable en la cocina con estos prácticos mandiles, ideales para el uso diario. Color al azar.",
+  precios: {
+   "1": 7.95,
+     },
+  imagen: "Imagen1025.jpeg",
+  stock: 2
+},
+                                {
+  nombre: "6354FLY NOVA",
+  categoria: "Juguetes",
+  descripcion: "Diviértete con esta esfera voladora con luces LED brillantes. Se controla fácilmente con la mano, ideal para juegos en grupo.",
+  precios: {
+   "1": 9.95,
+   "1": 8.95,
+     },
+  imagen: "Imagen1026.jpeg",
+  stock: 20
+},
+                                {
+  nombre: "6355VISERA SPORT",
+  categoria: "Hogar / Cocina",
+  descripcion: "Protege tu rostro del sol con estilo, ideal para hacer deporte, salir a caminar o disfrutar al aire libre. Color al azar.",
+  precios: {
+   "1": 4.95,
+   "3": 3.95,
+   "6": 3.75,
+   "12": 3.55,
+     },
+  imagen: "Imagen1027.jpeg",
+  stock: 20
+},
+                                 {
+  nombre: "6356TOMACORRIENTE MULTIUSO",
+  categoria: "Electrónica / Gadgets",
+  descripcion: "¡Conecta varios dispositivos a la vez! Cuenta con entradas universales, 3 puertos USB, 1 Type-C, interruptor y cable de 2 metros.",
+  precios: {
+   "1": 9.50,
+     },
+  imagen: "Imagen1028.jpeg",
+  stock: 18
 },
   ];
