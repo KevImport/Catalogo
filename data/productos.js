@@ -2081,10 +2081,9 @@ const productos = [
   precios: {
    "1": 3.95,
    "3": 2.85,
-   "6": 2.55,
   },
   imagen: "assets/img/productos/Imagen651.jpeg",
-  stock: 11
+  stock: 5
 },
      {
   nombre: "5840SET DE 12 PLUMONES ACRÍLICOS",
