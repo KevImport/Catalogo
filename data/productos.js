@@ -2540,16 +2540,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen733.jpeg",
   stock: 14
 },
-      {
-  nombre: "5965SET DE 12 BOLSAS DE REGALO",
-  categoria: "Decoración / Fiesta",
-  descripcion: "¡Presenta tus obsequios con estilo! Ideales para regalos, dulces, souvenirs, emprendimientos y toda ocasión especial. Medida: 21 x 11 x 27 cm. Color al azar.",
-  precios: {
-   "1": 8.95,
-  },
-  imagen: "assets/img/adicionales/Imagen734.jpeg",
-  stock: 2
-},
         {
   nombre: "5966SET DE 10 BOLSITAS CON LAZO",
   categoria: "Decoración / Fiesta",
