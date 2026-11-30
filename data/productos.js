@@ -4338,7 +4338,7 @@ const productos = [
    "12": 5.55,
      },
   imagen: "assets/img/productos/Imagen1000.jpeg",
-  stock: 17
+  stock: 13
 }, 
                      {
   nombre: "6325SCOOTER GRAFITI CON LUCES LED",
