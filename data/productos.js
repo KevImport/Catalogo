@@ -4485,7 +4485,7 @@ const productos = [
    "6": 1.75,
    "12": 1.55,
      },
-  imagen: "Imagen1015.jpeg",
+  imagen: "assets/img/productos/Imagen1015.jpeg",
   stock: 18
 },
                            {
@@ -4495,7 +4495,7 @@ const productos = [
   precios: {
    "1": 18.95,
      },
-  imagen: "Imagen1016.jpeg",
+  imagen: "assets/img/productos/Imagen1016.jpeg",
   stock: 4
 },
                             {
@@ -4505,7 +4505,7 @@ const productos = [
   precios: {
    "1": 18.95,
      },
-  imagen: "Imagen1017.jpeg",
+  imagen: "assets/img/productos/Imagen1017.jpeg",
   stock: 85
 },
                             {
@@ -4515,7 +4515,7 @@ const productos = [
   precios: {
    "1": 9.90,
      },
-  imagen: "Imagen1018.jpeg",
+  imagen: "assets/img/productos/Imagen1018.jpeg",
   stock: 5
 },
                             {
@@ -4526,7 +4526,7 @@ const productos = [
    "1": 2.95,
    "3": 1.95,
      },
-  imagen: "Imagen1019.jpeg",
+  imagen: "assets/img/productos/Imagen1019.jpeg",
   stock: 30
 },
                             {
@@ -4536,7 +4536,7 @@ const productos = [
   precios: {
    "1": 8.95,
      },
-  imagen: "Imagen1020.jpeg",
+  imagen: "assets/img/productos/Imagen1020.jpeg",
   stock: 17
 },
                              {
@@ -4549,7 +4549,7 @@ const productos = [
    "6": 1.75,
    "12": 1.55,
      },
-  imagen: "Imagen1021.jpeg",
+  imagen: "assets/img/productos/Imagen1021.jpeg",
   stock: 64
 },
                               {
@@ -4559,7 +4559,7 @@ const productos = [
   precios: {
    "1": 3.95,
      },
-  imagen: "Imagen1022.jpeg",
+  imagen: "assets/img/productos/Imagen1022.jpeg",
   stock: 11
 },
                               {
@@ -4572,7 +4572,7 @@ const productos = [
    "6": 3.75,
    "12": 3.55,
      },
-  imagen: "Imagen1023.jpeg",
+  imagen: "assets/img/productos/Imagen1023.jpeg",
   stock: 92
 },
                                {
@@ -4585,7 +4585,7 @@ const productos = [
    "6": 3.75,
    "12": 3.55,
      },
-  imagen: "Imagen1024.jpeg",
+  imagen: "assets/img/productos/Imagen1024.jpeg",
   stock: 14
 },
                                {
@@ -4595,7 +4595,7 @@ const productos = [
   precios: {
    "1": 7.95,
      },
-  imagen: "Imagen1025.jpeg",
+  imagen: "assets/img/productos/Imagen1025.jpeg",
   stock: 2
 },
                                 {
@@ -4606,7 +4606,7 @@ const productos = [
    "1": 9.95,
    "1": 8.95,
      },
-  imagen: "Imagen1026.jpeg",
+  imagen: "assets/img/productos/Imagen1026.jpeg",
   stock: 20
 },
                                 {
@@ -4619,7 +4619,7 @@ const productos = [
    "6": 3.75,
    "12": 3.55,
      },
-  imagen: "Imagen1027.jpeg",
+  imagen: "assets/img/productos/Imagen1027.jpeg",
   stock: 20
 },
                                  {
@@ -4629,7 +4629,7 @@ const productos = [
   precios: {
    "1": 9.50,
      },
-  imagen: "Imagen1028.jpeg",
+  imagen: "assets/img/productos/Imagen1028.jpeg",
   stock: 18
 },
   ];
