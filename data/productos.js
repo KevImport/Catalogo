@@ -4475,9 +4475,12 @@ const productos = [
                             {
   nombre: "6344ACNE PATCH - PARCHES PARA GRANITOS",
   categoria: "Higiene / Cuidado Personal",
-  descripcion: "Prepara deliciosos waffles con la divertida waflera de Mickey, ideal para disfrutar desayunos especiales y sorprender a los pequeños de la casa.",
+  descripcion: "Protege, cubre y ayuda a cuidar los granitos con parches adhesivos de diseños cute, ideales para lucir una piel protegida con estilo.",
   precios: {
-   "1": 18.95,
+   "1": 3.95,
+   "3": 2.55,
+   "6": 2.25,
+   "12": 1.95,
      },
   imagen: "assets/img/productos/Imagen1017.jpeg",
   stock: 85
