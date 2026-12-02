@@ -75,7 +75,7 @@ const productos = [
     "3": 1.95,
   },
   imagen: "assets/img/productos/Imagen46.jpg",
-  stock: 10
+  stock: 6
 },
 {
   nombre: "4675COLLAR PURE LOVE",
@@ -3988,10 +3988,9 @@ const productos = [
   descripcion: "¡Colores que dan vida a tu creatividad! Ideales para dibujar, colorear y realizar hermosas creaciones con su diseño triangular fácil de sujetar.",
   precios: {
    "1": 4.95,
-   "3": 3.95,
      },
   imagen: "assets/img/productos/Imagen965.jpeg",
-  stock: 3
+  stock: 2
 },
                            {
   nombre: "6277PASTILLERO DE 2 COMPARTIMIENTOS CON CORTADOR",
@@ -4104,8 +4103,7 @@ const productos = [
   precios: {
    "1": 2.95,
    "3": 1.95,
-   "6": 1.75,
-     },
+       },
   imagen: "assets/img/productos/Imagen978.jpeg",
   stock: 10
 },
@@ -4526,7 +4524,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen1021.jpeg",
-  stock: 64
+  stock: 63
 },
                               {
   nombre: "6349SUPER GLUE - PEGAMENTO INSTANTÁNEO",
@@ -4536,7 +4534,7 @@ const productos = [
    "1": 3.95,
      },
   imagen: "assets/img/productos/Imagen1022.jpeg",
-  stock: 11
+  stock: 10
 },
                               {
   nombre: "6350TABLET LCD 8.5 PARA DIBUJAR Y ESCRIBIR",
@@ -4572,7 +4570,7 @@ const productos = [
    "1": 7.95,
      },
   imagen: "assets/img/productos/Imagen1025.jpeg",
-  stock: 2
+  stock: 1
 },
                                 {
   nombre: "6354FLY NOVA",
@@ -4583,7 +4581,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen1026.jpeg",
-  stock: 20
+  stock: 15
 },
                                 {
   nombre: "6355VISERA SPORT",
@@ -4596,7 +4594,7 @@ const productos = [
    "12": 3.55,
      },
   imagen: "assets/img/productos/Imagen1027.jpeg",
-  stock: 17
+  stock: 16
 },
                                  {
   nombre: "6356TOMACORRIENTE MULTIUSO",
