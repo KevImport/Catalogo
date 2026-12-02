@@ -2990,7 +2990,7 @@ const productos = [
    "1": 39.90,
      },
   imagen: "assets/img/productos/Imagen832.jpeg",
-  stock: 5
+  stock: 3
 },
                {
   nombre: "6093LÁPIZ DE COLORES INFINITOS – 12 PUNTAS INTERCAMBIABLES",
