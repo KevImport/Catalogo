@@ -99,7 +99,7 @@ const productos = [
     "6": 1.95,
   },
   imagen: "assets/img/productos/Imagen58.jpg",
-  stock: 12
+  stock: 6
 },
 {
   nombre: "4547CORTADOR DE PASTILLA",
@@ -679,7 +679,7 @@ const productos = [
     "3": 2.95,
  },
   imagen: "assets/img/productos/Imagen205.jpeg",
-  stock: 8
+  stock: 7
 },
  {
   nombre: "5120LLAVERO LÁSER MULTIFUNCIONAL",
@@ -1628,10 +1628,9 @@ const productos = [
   precios: {
    "1": 3.95,
    "3": 2.95,
-   "6": 2.65,
        },
   imagen: "assets/img/productos/Imagen528.jpeg",
-  stock: 7
+  stock: 3
 },
                   {
   nombre: "5643PACK DE ALMOHADILLAS DE FIELTRO",
@@ -1776,7 +1775,7 @@ const productos = [
    "6": 2.75,
        },
   imagen: "assets/img/productos/Imagen571.jpeg",
-  stock: 6
+  stock: 3
 },
   {
   nombre: "5737ORGANIZADOR DE GORRAS",
@@ -2085,16 +2084,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen651.jpeg",
   stock: 5
 },
-     {
-  nombre: "5840SET DE 12 PLUMONES ACRÍLICOS",
-  categoria: "Escolar / Papelería",
-  descripcion: "Colores intensos y de secado rápido para todo tipo de manualidades. Ideales para pintar en madera, vidrio, piedra, cerámica, papel y más.",
-  precios: {
-   "1": 6.95,
-  },
-  imagen: "assets/img/productos/Imagen653.jpeg",
-  stock: 2
-},
       {
   nombre: "5844ESTUCHE DE EXHIBICIÓN 3D",
   categoria: "Hogar / Cocina",
@@ -2128,7 +2117,7 @@ const productos = [
    "3": 1.95,
   },
   imagen: "assets/img/productos/Imagen661.jpeg",
-  stock: 15
+  stock: 14
 },
        {
   nombre: "5858PROTECTOR DE TECLADO",
@@ -2173,7 +2162,7 @@ const productos = [
    "3": 6.95,
   },
   imagen: "assets/img/productos/Imagen668.jpeg",
-  stock: 10
+  stock: 9
 },
                       {
   nombre: "5875CINTA DE EMBALAJE 400 YARDAS",
@@ -2488,10 +2477,9 @@ const productos = [
   precios: {
    "1": 5.95,
    "3": 4.95,
-   "6": 4.75,
   },
   imagen: "assets/img/productos/Imagen726.jpeg",
-  stock: 6
+  stock: 5
 },
                        {
   nombre: "5954CARRUSEL MUSICAL",
@@ -2616,7 +2604,7 @@ const productos = [
    "1": 11.90,
      },
   imagen: "assets/img/productos/Imagen748.jpeg",
-  stock: 3
+  stock: 2
 },
   {
   nombre: "5992ASPIRADORA PORTÁTIL",
@@ -2894,7 +2882,7 @@ const productos = [
    "6": 2.75,
      },
   imagen: "assets/img/productos/Imagen806.jpeg",
-  stock: 7
+  stock: 6
 },
           {
   nombre: "6058JABONERA CON REJILLA",
@@ -3013,7 +3001,7 @@ const productos = [
    "3": 2.95,
      },
   imagen: "assets/img/productos/Imagen838.jpeg",
-  stock: 12
+  stock: 10
 },  
   {
   nombre: "6098ROLLO FILM PARA ALIMENTOS",
@@ -3090,7 +3078,7 @@ const productos = [
    "3": 2.85,
      },
   imagen: "assets/img/productos/Imagen858.jpeg",
-  stock: 4
+  stock: 3
 },
              {
   nombre: "6120SET DE 10 VASOS NAVIDEÑOS",
@@ -3396,7 +3384,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen894.jpeg",
-  stock: 28
+  stock: 27
 },
     {
   nombre: "6167VELA LED LARGA",
@@ -3490,7 +3478,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen906.jpeg",
-  stock: 8
+  stock: 7
 },
           {
   nombre: "6183DESATORADOR DE TUBERÍAS",
@@ -3633,7 +3621,7 @@ const productos = [
    "6": 3.55,
      },
   imagen: "assets/img/productos/Imagen917.png",
-  stock: 16
+  stock: 12
 },
      {
   nombre: "6203DESMAQUILLANTE MÁGICO HECHIZO DE ARROZ",
@@ -3687,7 +3675,7 @@ const productos = [
    "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen923.jpeg",
-  stock: 19
+  stock: 18
 },
        {
   nombre: "6209PAPEL FOTOGRÁFICO A4",
@@ -3709,7 +3697,7 @@ const productos = [
    "6": 3.25,
      },
   imagen: "assets/img/productos/Imagen925.jpeg",
-  stock: 6
+  stock: 5
 },
        {
   nombre: "6211ILUMINADOR EN PERLAS",
@@ -3826,10 +3814,9 @@ const productos = [
   precios: {
    "1": 7.95,
    "3": 6.95,
-   "6": 6.75,
      },
   imagen: "assets/img/productos/Imagen944.jpeg",
-  stock: 6
+  stock: 5
 },
                  {
   nombre: "6240BRAZALETE BOHEMIO",
@@ -3870,7 +3857,7 @@ const productos = [
    "3": 1.95,
      },
   imagen: "assets/img/productos/Imagen951.jpeg",
-  stock: 26
+  stock: 23
 },
              {
   nombre: "6253BARRA DE LUZ DE EMERGENCIA RECARGABLE",
@@ -4065,7 +4052,7 @@ const productos = [
    "1": 13.90,
      },
   imagen: "assets/img/productos/Imagen971.jpeg",
-  stock: 8
+  stock: 7
 },
                                  {
   nombre: "6286JUGUETE MINI TOCADOR",
@@ -4305,7 +4292,7 @@ const productos = [
    "1": 9.95,
      },
   imagen: "assets/img/productos/Imagen998.jpeg",
-  stock: 6
+  stock: 5
 }, 
                    {
   nombre: "6323ABEJITA",
@@ -4325,10 +4312,9 @@ const productos = [
    "1": 6.95,
    "3": 5.95,
    "6": 5.75,
-   "12": 5.55,
-     },
+       },
   imagen: "assets/img/productos/Imagen1000.jpeg",
-  stock: 13
+  stock: 9
 }, 
                      {
   nombre: "6325SCOOTER GRAFITI CON LUCES LED",
@@ -4443,7 +4429,7 @@ const productos = [
    "1": 39.90,
      },
   imagen: "assets/img/productos/Imagen1012.jpeg",
-  stock: 12
+  stock: 22
 },
                        {
   nombre: "6339DRONE E99 PRO",
@@ -4517,7 +4503,7 @@ const productos = [
    "3": 1.95,
      },
   imagen: "assets/img/productos/Imagen1019.jpeg",
-  stock: 30
+  stock: 27
 },
                             {
   nombre: "6347PARLANTE RGB",
@@ -4610,7 +4596,7 @@ const productos = [
    "12": 3.55,
      },
   imagen: "assets/img/productos/Imagen1027.jpeg",
-  stock: 20
+  stock: 17
 },
                                  {
   nombre: "6356TOMACORRIENTE MULTIUSO",
@@ -4620,6 +4606,6 @@ const productos = [
    "1": 9.50,
      },
   imagen: "assets/img/productos/Imagen1028.jpeg",
-  stock: 18
+  stock: 17
 },
   ];
