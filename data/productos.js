@@ -1719,7 +1719,7 @@ const productos = [
    "1": 17.95,
        },
   imagen: "assets/img/productos/Imagen556.png",
-  stock: 3
+  stock: 2
 },
      {
   nombre: "5688RECIPIENTE PARA SNACKS DISEÑO CALABAZA",
@@ -3221,7 +3221,7 @@ const productos = [
    "3": 7.95,
      },
   imagen: "assets/img/productos/Imagen877.jpeg",
-  stock: 6
+  stock: 4
 },
          {
   nombre: "6147CUBIERTA PARA PLATOS",
@@ -3397,7 +3397,7 @@ const productos = [
    "12": 2.35,
      },
   imagen: "assets/img/productos/Imagen896.jpeg",
-  stock: 18
+  stock: 12
 },
           {
   nombre: "6170FUNDA PARA LAVADORA CON DISEÑO",
@@ -3732,7 +3732,7 @@ const productos = [
    "1": 7.95,
      },
   imagen: "assets/img/productos/Imagen932.jpeg",
-  stock: 4
+  stock: 3
 },
              {
   nombre: "6220MUÑECO PATILARGA - BELLA NAVIDAD",
@@ -4159,7 +4159,7 @@ const productos = [
    "1": 6.95,
      },
   imagen: "assets/img/productos/Imagen984.jpeg",
-  stock: 5
+  stock: 1
 },
                                             {
   nombre: "6305CAMIONETA TESLA CON HUMO Y LUCES LED",
@@ -4169,7 +4169,7 @@ const productos = [
    "1": 25.90,
      },
   imagen: "assets/img/productos/Imagen994.jpeg",
-  stock: 21
+  stock: 7
 },
                                              {
   nombre: "6306MANTEL ROJO NAVIDEÑO 150 × 250cm",
@@ -4199,7 +4199,7 @@ const productos = [
    "1": 9.95,
      },
   imagen: "assets/img/productos/Imagen988.jpeg",
-  stock: 10
+  stock: 8
 },
               {
   nombre: "6311LIMPIADOR DE LAVADORA",
@@ -4300,7 +4300,7 @@ const productos = [
    "1": 22.90,
      },
   imagen: "assets/img/productos/Imagen999.jpeg",
-  stock: 8
+  stock: 4
 }, 
                    {
   nombre: "6324MINI VENTILADOR PORTÁTIL RECARGABLE",
@@ -4354,7 +4354,7 @@ const productos = [
    "1": 15.95,
      },
   imagen: "assets/img/productos/Imagen1004.jpeg",
-  stock: 4
+  stock: 1
 }, 
                      {
   nombre: "6331GLOBO FELIZ NAVIDAD",
@@ -4383,10 +4383,10 @@ const productos = [
   categoria: "Juguetes",
   descripcion: "¡Diversión y aventura en cada lanzamiento! Juega, apunta y lanza para disfrutar de horas de entretenimiento.",
   precios: {
-   "1": 17.90,
+   "1": 13.90,
      },
   imagen: "assets/img/productos/Imagen1007.jpeg",
-  stock: 23
+  stock: 22
 }, 
                        {
   nombre: "6334METRALLETA DE HIDROGEL CON LÁSER",
@@ -4406,7 +4406,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen1010.jpeg",
-  stock: 10
+  stock: 6
 },
                        {
   nombre: "6337COBERTOR NAVIDEÑO PARA LICUADORA",
