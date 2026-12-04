@@ -4565,17 +4565,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen1024.jpeg",
   stock: 14
 },
-                               {
-  nombre: "6352MANDIL COLOR ENTERO",
-  categoria: "Hogar / Cocina",
-  descripcion: "Mantén tu ropa limpia y luce siempre impecable en la cocina con estos prácticos mandiles, ideales para el uso diario. Color al azar.",
-  precios: {
-   "1": 7.95,
-     },
-  imagen: "assets/img/productos/Imagen1025.jpeg",
-  stock: 1
-},
-                                {
+                                 {
   nombre: "6354FLY NOVA",
   categoria: "Juguetes",
   descripcion: "Diviértete con esta esfera voladora con luces LED brillantes. Se controla fácilmente con la mano, ideal para juegos en grupo.",
