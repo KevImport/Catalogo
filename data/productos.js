@@ -4572,7 +4572,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen1026.jpeg",
-  stock: 15
+  stock: 6
 },
                                 {
   nombre: "6355VISERA SPORT",
@@ -4596,5 +4596,15 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen1028.jpeg",
   stock: 17
+},
+                                  {
+  nombre: "6360CONTENEDOR CON 48 CARRITOS",
+  categoria: "Juguetes",
+  descripcion: "¡Diversión sobre ruedas! Incluye 48 carritos en un contenedor para guardar, organizar y llevarlos a todas partes.",
+  precios: {
+   "1": 39.90,
+     },
+  imagen: "assets/img/productos/Imagen1029.jpeg",
+  stock: 3
 },
   ];
