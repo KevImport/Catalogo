@@ -4090,11 +4090,9 @@ const productos = [
   precios: {
    "1": 5.95,
    "3": 4.95,
-   "6": 4.75,
-   "12": 4.55,
      },
   imagen: "assets/img/productos/Imagen977.jpeg",
-  stock: 30
+  stock: 6
 },
                                     {
   nombre: "6292REPELENTE ESPIRAL",
