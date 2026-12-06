@@ -4485,12 +4485,9 @@ const productos = [
   descripcion: "Limpieza suave y delicada con extracto de manzanilla, fórmula hipoalergénica y sin lágrimas para cuidar el cabello de tu bebé.",
   precios: {
    "1": 4.95,
-   "3": 3.95,
-   "6": 3.75,
-   "12": 3.55,
      },
   imagen: "assets/img/productos/Imagen1024.jpeg",
-  stock: 14
+  stock: 2
 },
                                  {
   nombre: "6354FLY NOVA",
