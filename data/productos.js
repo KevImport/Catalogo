@@ -1660,11 +1660,9 @@ const productos = [
   descripcion: "Hidrata y protege los labios del resecamiento. Ideal para llevar a todos lados y uso diario.",
   precios: {
    "1": 4.95,
-   "3": 3.55,
-   "5": 3.25,
        },
   imagen: "assets/img/productos/Imagen535.jpeg",
-  stock: 5
+  stock: 1
 },
                {
   nombre: "5657REPISA HUMANOIDE",
@@ -2117,7 +2115,7 @@ const productos = [
    "3": 1.95,
   },
   imagen: "assets/img/productos/Imagen661.jpeg",
-  stock: 14
+  stock: 10
 },
        {
   nombre: "5858PROTECTOR DE TECLADO",
@@ -2151,7 +2149,7 @@ const productos = [
    "6": 1.95,
   },
   imagen: "assets/img/productos/Imagen667.jpeg",
-  stock: 10
+  stock: 6
 },
                {
   nombre: "5868LLAVERO GRABADORA KWAI",
@@ -2916,7 +2914,7 @@ const productos = [
    "1": 7.95,
      },
   imagen: "assets/img/productos/Imagen814.jpeg",
-  stock: 5
+  stock: 4
 },
        {
   nombre: "6071PACK DE 8 BARRAS DE SILICONA",
@@ -2950,16 +2948,6 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen823.jpeg",
   stock: 10
-},
-  {
-  nombre: "6078MOCHILA ANTIROBO DE DAMA",
-  categoria: "Accesorios",
-  descripcion: "Diseño antirrobo, ligera y cómoda para llevar todo con seguridad. Material resistente e impermeable, ideal para el día a día. No incluye llavero, diseño al azar.",
-  precios: {
-   "1": 12.95,
-     },
-  imagen: "assets/img/productos/Imagen825.jpeg",
-  stock: 4
 },
     {
   nombre: "6079PACK 4 LIBROS MÁGICOS MONTESSORI",
@@ -3218,10 +3206,9 @@ const productos = [
   descripcion: "Dale un toque navideño y acogedor a tu baño con este lindo set de 3 piezas. Ideal para decorar tu hogar y disfrutar de la magia de la Navidad. Diseño al azar.",
   precios: {
    "1": 8.95,
-   "3": 7.95,
      },
   imagen: "assets/img/productos/Imagen877.jpeg",
-  stock: 4
+  stock: 2
 },
          {
   nombre: "6147CUBIERTA PARA PLATOS",
@@ -3588,29 +3575,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen914.png",
   stock: 20
 },
-   {
-  nombre: "6200PERRITO GRADUADO 20cm",
-  categoria: "Juguetes",
-  descripcion: "Un detalle tierno y especial para celebrar grandes logros. ¡Ideal para regalos, graduaciones y recuerdos inolvidables!",
-  precios: {
-   "1": 10.00,
-   "3": 8.50,
-     },
-  imagen: "assets/img/productos/Imagen915.jpeg",
-  stock: 29
-},
-     {
-  nombre: "6201OSITO GRADUADO 20cm",
-  categoria: "Juguetes",
-  descripcion: "Un detalle tierno y especial para celebrar un gran logro y guardar un recuerdo inolvidable. Ideal para graduaciones escolares, universitarias o para sorprender a esa persona especial. Color al azar",
-  precios: {
-   "1": 10.00,
-   "3": 8.50,
-   "6": 8.20,
-     },
-  imagen: "assets/img/productos/Imagen916.jpeg",
-  stock: 53
-},
      {
   nombre: "6202DELINEADOR CON SELLO",
   categoria: "Belleza / Cosmética",
@@ -3675,7 +3639,7 @@ const productos = [
    "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen923.jpeg",
-  stock: 18
+  stock: 17
 },
        {
   nombre: "6209PAPEL FOTOGRÁFICO A4",
@@ -4300,18 +4264,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen999.jpeg",
   stock: 4
 }, 
-                   {
-  nombre: "6324MINI VENTILADOR PORTÁTIL RECARGABLE",
-  categoria: "Hogar / Cocina",
-  descripcion: "¡Disfruta de aire fresco donde quieras! Compacto, ligero, carga USB y base multifunción con soporte para celular.",
-  precios: {
-   "1": 6.95,
-   "3": 5.95,
-   "6": 5.75,
-       },
-  imagen: "assets/img/productos/Imagen1000.jpeg",
-  stock: 9
-}, 
                      {
   nombre: "6325SCOOTER GRAFITI CON LUCES LED",
   categoria: "Juguetes",
@@ -4404,7 +4356,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen1010.jpeg",
-  stock: 6
+  stock: 5
 },
                        {
   nombre: "6337COBERTOR NAVIDEÑO PARA LICUADORA",
@@ -4425,7 +4377,7 @@ const productos = [
    "1": 39.90,
      },
   imagen: "assets/img/productos/Imagen1012.jpeg",
-  stock: 22
+  stock: 21
 },
                        {
   nombre: "6339DRONE E99 PRO",
@@ -4481,7 +4433,7 @@ const productos = [
    "12": 1.95,
      },
   imagen: "assets/img/productos/Imagen1017.jpeg",
-  stock: 85
+  stock: 79
 },
                             {
   nombre: "6345CARGADOR REDD 67W",
@@ -4525,7 +4477,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen1021.jpeg",
-  stock: 63
+  stock: 57
 },
                               {
   nombre: "6349SUPER GLUE - PEGAMENTO INSTANTÁNEO",
@@ -4548,7 +4500,7 @@ const productos = [
    "12": 3.55,
      },
   imagen: "assets/img/productos/Imagen1023.jpeg",
-  stock: 92
+  stock: 75
 },
                                {
   nombre: "6351SHAMPOO INFANTIL 300ML",
@@ -4572,7 +4524,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen1026.jpeg",
-  stock: 6
+  stock: 4
 },
                                 {
   nombre: "6355VISERA SPORT",
@@ -4585,7 +4537,7 @@ const productos = [
    "12": 3.55,
      },
   imagen: "assets/img/productos/Imagen1027.jpeg",
-  stock: 16
+  stock: 13
 },
                                  {
   nombre: "6356TOMACORRIENTE MULTIUSO",
@@ -4595,7 +4547,7 @@ const productos = [
    "1": 9.50,
      },
   imagen: "assets/img/productos/Imagen1028.jpeg",
-  stock: 17
+  stock: 14
 },
                                   {
   nombre: "6360CONTENEDOR CON 48 CARRITOS",
@@ -4606,5 +4558,17 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen1029.jpeg",
   stock: 3
+},
+                                   {
+  nombre: "6365PELUCHE DE GRADUACIÓN",
+  categoria: "Juguetes",
+  descripcion: " Tiernos peluches con toga, birrete y diploma incluido. ¡El regalo perfecto para celebrar grandes logros y crear recuerdos inolvidables!. Despacho surtido",
+  precios: {
+   "1": 8.95,
+   "3": 7.95,
+   "12": 7.55,
+     },
+  imagen: "assets/img/productos/Imagen1033.jpeg",
+  stock: 64
 },
   ];
