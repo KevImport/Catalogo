@@ -4454,7 +4454,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen1021.jpeg",
-  stock: 57
+  stock: 51
 },
                               {
   nombre: "6349SUPER GLUE - PEGAMENTO INSTANTÁNEO",
@@ -4551,7 +4551,7 @@ const productos = [
    "1": 7.95,
      },
   imagen: "assets/img/productos/Imagen1031.jpeg",
-  stock: 8
+  stock: 7
 },
                                    {
   nombre: "6363GEL REFRIGERANTE",
