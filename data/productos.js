@@ -2184,18 +2184,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen674.jpeg",
   stock: 1
 },
-             {
-  nombre: "5877MEDIAS LARGAS MARCAS",
-  categoria: "Ropa interior",
-  descripcion: "Dale un toque único a tu outfit con medias largas de excelente calidad, cómodas y resistentes para cualquier ocasión. Ideales para deporte, entrenamiento y uso diario",
-  precios: {
-   "1": 6.95,
-   "3": 5.55,
-   "6": 5.25,
-  },
-  imagen: "assets/img/productos/Imagen675.jpeg",
-  stock: 6
-},
         {
   nombre: "5881ARETES FLOR PELA",
   categoria: "Accesorios",
@@ -4176,17 +4164,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen989.jpeg",
   stock: 24
 },
-               {
-  nombre: "6312MEDIAS NAVIDEÑAS",
-  categoria: "Navidad",
-  descripcion: "Diseños divertidos de Santa, renos, pingüinos y muñecos de nieve. ¡Suaves, cómodas y perfectas para darle un toque navideño a tus pies! Talla única: Standard. Diseño al azar.",
-  precios: {
-   "1": 2.95,
-   "1": 1.95,
-     },
-  imagen: "assets/img/productos/Imagen990.jpeg",
-  stock: 9
-}, 
               {
   nombre: "6313TAPIZ NAVIDEÑO DE PARED 180 x 200cm",
   categoria: "Navidad",
