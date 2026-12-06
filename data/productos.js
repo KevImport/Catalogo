@@ -4523,7 +4523,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen1028.jpeg",
   stock: 14
 },
-                                  {
+                                   {
   nombre: "6360CONTENEDOR CON 48 CARRITOS",
   categoria: "Juguetes",
   descripcion: "¡Diversión sobre ruedas! Incluye 48 carritos en un contenedor para guardar, organizar y llevarlos a todas partes.",
@@ -4533,10 +4533,41 @@ const productos = [
   imagen: "assets/img/productos/Imagen1029.jpeg",
   stock: 3
 },
+                                  {
+  nombre: "6361CONSOLA RETRO",
+  categoria: "Juguetes",
+  descripcion: "Revive la emoción de los clásicos juegos retro. Incluye 2 mandos para jugar en compañía. ¡Diversión y nostalgia en un solo equipo!",
+  precios: {
+   "1": 69.90,
+     },
+  imagen: "assets/img/productos/Imagen1030.jpeg",
+  stock: 4
+},
+                                   {
+  nombre: "6362MOSQUITERO NET PARA CAMA",
+  categoria: "Hogar / Cocina",
+  descripcion: "¡Protege tus noches de los molestos insectos! Malla fina, ligera y transpirable, de fácil instalación y amplia cobertura. Para camas de 1.5 plaza. Color al azar",
+  precios: {
+   "1": 7.95,
+     },
+  imagen: "assets/img/productos/Imagen1031.jpeg",
+  stock: 8
+},
+                                   {
+  nombre: "6363GEL REFRIGERANTE",
+  categoria: "Hogar / Cocina",
+  descripcion: "Ideal para golpes, fiebre, dolores musculares y conservar alimentos, bebidas y leche materna fríos. ¡Reutilizable, práctico y fácil de usar!",
+  precios: {
+   "1": 5.95,
+   "3": 4.95,
+     },
+  imagen: "assets/img/productos/Imagen1031.jpeg",
+  stock: 36
+},
                                    {
   nombre: "6365PELUCHE DE GRADUACIÓN",
   categoria: "Juguetes",
-  descripcion: " Tiernos peluches con toga, birrete y diploma incluido. ¡El regalo perfecto para celebrar grandes logros y crear recuerdos inolvidables!. Despacho surtido",
+  descripcion: "Tiernos peluches con toga, birrete y diploma incluido. ¡El regalo perfecto para celebrar grandes logros y crear recuerdos inolvidables!. Despacho surtido",
   precios: {
    "1": 8.95,
    "3": 7.95,
@@ -4544,5 +4575,28 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen1033.jpeg",
   stock: 64
+},
+                                    {
+  nombre: "6366PINZA MULTIUSO PARA COCINA",
+  categoria: "Hogar / Cocina",
+  descripcion: "Ideal para retirar espinas del pescado, extraer el corazón de las frutas y eliminar impurezas de manera práctica y precisa. Color al azar",
+  precios: {
+   "1": 4.95,
+   "3": 3.55,
+   "6": 3.25,
+   "12": 2.95,
+     },
+  imagen: "assets/img/productos/Imagen1034.jpeg",
+  stock: 27
+},
+                                    {
+  nombre: "6367JUEGO STOP ELECTRONICO - BASTA",
+  categoria: "Juguetes",
+  descripcion: "¡Pon a prueba tu rapidez mental! Diviértete respondiendo, jugando y compitiendo en familia con este entretenido juego electrónico.",
+  precios: {
+   "1": 19.90,
+     },
+  imagen: "assets/img/productos/Imagen1035.jpeg",
+  stock: 13
 },
   ];
