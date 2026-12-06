@@ -4333,7 +4333,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen1010.jpeg",
-  stock: 5
+  stock: 3
 },
                        {
   nombre: "6337COBERTOR NAVIDEÑO PARA LICUADORA",
