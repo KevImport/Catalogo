@@ -913,7 +913,7 @@ const productos = [
    "6": 0.95,
   },
   imagen: "assets/img/productos/Imagen291.jpeg",
-  stock: 60
+  stock: 20
 },
   {
   nombre: "5287SARTA DE COHETECILLOS",
