@@ -4528,7 +4528,7 @@ const productos = [
   categoria: "Juguetes",
   descripcion: "¡Diversión sobre ruedas! Incluye 48 carritos en un contenedor para guardar, organizar y llevarlos a todas partes.",
   precios: {
-   "1": 39.90,
+   "1": 35.90,
      },
   imagen: "assets/img/productos/Imagen1029.jpeg",
   stock: 3
