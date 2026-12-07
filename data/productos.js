@@ -4323,7 +4323,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen1010.jpeg",
-  stock: 3
+  stock: 2
 },
                        {
   nombre: "6337COBERTOR NAVIDEÑO PARA LICUADORA",
@@ -4577,7 +4577,7 @@ const productos = [
    "12": 2.95,
      },
   imagen: "assets/img/productos/Imagen1034.jpeg",
-  stock: 27
+  stock: 24
 },
                                     {
   nombre: "6367JUEGO STOP ELECTRONICO - BASTA",
