@@ -1630,7 +1630,7 @@ const productos = [
    "3": 2.95,
        },
   imagen: "assets/img/productos/Imagen528.jpeg",
-  stock: 3
+  stock: 6
 },
                   {
   nombre: "5643PACK DE ALMOHADILLAS DE FIELTRO",
@@ -2050,16 +2050,6 @@ const productos = [
   },
   imagen: "assets/img/productos/Imagen639.jpeg",
   stock: 21
-},
-   {
-  nombre: "5827PARCHE DE CUERO 50 x 130 CM - COLOR NEGRO",
-  categoria: "Hogar / Cocina",
-  descripcion: "Tamaño amplio para múltiples reparaciones. Ideal para sofás, asientos, carteras y más. Resistente, elegante y fácil de aplicar.",
-  precios: {
-   "1": 6.95,
-  },
-  imagen: "assets/img/productos/Imagen640.png",
-  stock: 1
 },
    {
   nombre: "5809LEGGIN SUPLEX TALLAS L",
@@ -3321,7 +3311,7 @@ const productos = [
    "1": 6.95,
      },
   imagen: "assets/img/productos/Imagen891.jpeg",
-  stock: 9
+  stock: 7
 },
   {
   nombre: "6161CORAZÓN COLGADOR PARA LLAVES",
@@ -3865,7 +3855,7 @@ const productos = [
    "1": 9.90,
      },
   imagen: "assets/img/productos/Imagen956.jpeg",
-  stock: 3
+  stock: 2
 },
                    {
   nombre: "6263JUGUETE BATERÍA MUSICAL",
@@ -4162,7 +4152,7 @@ const productos = [
    "12": 2.95,
      },
   imagen: "assets/img/productos/Imagen989.jpeg",
-  stock: 24
+  stock: 21
 },
               {
   nombre: "6313TAPIZ NAVIDEÑO DE PARED 180 x 200cm",
@@ -4431,7 +4421,7 @@ const productos = [
    "3": 1.95,
      },
   imagen: "assets/img/productos/Imagen1019.jpeg",
-  stock: 27
+  stock: 30
 },
                             {
   nombre: "6347PARLANTE RGB",
