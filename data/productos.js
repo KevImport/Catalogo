@@ -4293,7 +4293,7 @@ const productos = [
    "1": 23.90,
      },
   imagen: "assets/img/productos/Imagen1006.jpeg",
-  stock: 5
+  stock: 3
 }, 
                        {
   nombre: "6333PISTOLA LANZA BOLAS Y AVIONES",
