@@ -4023,7 +4023,7 @@ const productos = [
    "1": 7.95,
      },
   imagen: "assets/img/productos/Imagen975.jpeg",
-  stock: 7
+  stock: 2
 },
                                                                {
   nombre: "6291SQUISHY DUMPLING",
