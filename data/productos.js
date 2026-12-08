@@ -4244,16 +4244,6 @@ const productos = [
   stock: 8
 }, 
                      {
-  nombre: "6328JUEGO DE 6 FUNDAS PARA SILLAS",
-  categoria: "Hogar / Cocina",
-  descripcion: "¡Renueva tu comedor con un toque moderno y elegante! Protege tus sillas con estas hermosas fundas texturizadas.",
-  precios: {
-   "1": 29.95,
-     },
-  imagen: "assets/img/productos/Imagen1003.jpeg",
-  stock: 1
-}, 
-                     {
   nombre: "6330JUEGO DE MEMORIA",
   categoria: "Hogar / Cocina",
   descripcion: "¡Pon a prueba tu rapidez mental y memoria! Incluye ruleta de letras y tarjetas para divertirse en familia.",
