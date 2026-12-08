@@ -2859,7 +2859,7 @@ const productos = [
    "3": 3.95,
      },
   imagen: "assets/img/productos/Imagen808.jpeg",
-  stock: 6
+  stock: 5
 },       
   {
   nombre: "6063VELAS ESTILO GLOBOS PARA CUMPLEAÑOS",
@@ -4109,7 +4109,7 @@ const productos = [
    "1": 14.95,
      },
   imagen: "assets/img/productos/Imagen985.jpeg",
-  stock: 2
+  stock: 1
 },
                                                {
   nombre: "6307PAQUETE DE 12 BOLSAS METALIZADAS NAVIDEÑAS – ZIPLOC",
@@ -4152,7 +4152,7 @@ const productos = [
    "1": 16.95,
      },
   imagen: "assets/img/productos/Imagen991.jpeg",
-  stock: 17
+  stock: 13
 },  
                  {
   nombre: "6315ESPUMA EXPANSIVA",
