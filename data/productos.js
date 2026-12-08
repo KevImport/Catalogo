@@ -2792,17 +2792,7 @@ const productos = [
    "1": 4.95,
      },
   imagen: "assets/img/productos/Imagen797.png",
-  stock: 2
-},
-      {
-  nombre: "6041SET DE 12 PLUMONES CON SELLO",
-  categoria: "Escolar / Papelería",
-  descripcion: "¡Dibuja, colorea y estampa con estos hermosos sellos! Incluye estuche práctico para mantenerlos ordenados y llevarlos donde quieras.",
-  precios: {
-   "1": 5.95,
-     },
-  imagen: "assets/img/productos/Imagen798.jpeg",
-  stock: 2
+  stock: 1
 },
       {
   nombre: "6043SET DE 24 SILBATOS DIVERTIDOS",
@@ -2956,7 +2946,7 @@ const productos = [
    "1": 39.90,
      },
   imagen: "assets/img/productos/Imagen832.jpeg",
-  stock: 3
+  stock: 1
 },
                {
   nombre: "6093LÁPIZ DE COLORES INFINITOS – 12 PUNTAS INTERCAMBIABLES",
@@ -3349,7 +3339,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen894.jpeg",
-  stock: 27
+  stock: 26
 },
     {
   nombre: "6167VELA LED LARGA",
@@ -3493,7 +3483,7 @@ const productos = [
    "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen909.jpeg",
-  stock: 10
+  stock: 9
 },
   {
   nombre: "6195DESINFECTANTE DE MANOS EN SPRAY",
