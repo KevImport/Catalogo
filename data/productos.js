@@ -2992,7 +2992,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen852.jpeg",
-  stock: 21
+  stock: 20
 },
                     {
   nombre: "6112CARRITO ORGANIZADOR DE 3 NIVELES",
@@ -3100,7 +3100,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen867.jpeg",
-  stock: 3
+  stock: 2
 },
                            {
   nombre: "6131ORGANIZADOR PARA BEBÉ",
@@ -3166,7 +3166,7 @@ const productos = [
    "1": 12.95,
      },
   imagen: "assets/img/productos/Imagen876.jpeg",
-  stock: 7
+  stock: 5
 },
        {
   nombre: "6144SET DE BAÑO NAVIDEÑO x 3 PIEZAS",
@@ -3483,7 +3483,7 @@ const productos = [
    "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen909.jpeg",
-  stock: 9
+  stock: 8
 },
   {
   nombre: "6195DESINFECTANTE DE MANOS EN SPRAY",
@@ -3573,7 +3573,7 @@ const productos = [
    "1": 9.95,
      },
   imagen: "assets/img/productos/Imagen920.jpeg",
-  stock: 8
+  stock: 7
 },
      {
   nombre: "6206LUSTRADOR DE ZAPATOS",
@@ -3965,16 +3965,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen969.jpeg",
   stock: 2
 },
-                               {
-  nombre: "6283SET DE 12 COLETS PARA EL CABELLO",
-  categoria: "Accesorios",
-  descripcion: "¡Luce hermosa con estos colets en colores surtidos! Ideales para crear peinados lindos y darle un toque especial a tu look diario.",
-  precios: {
-   "1": 10.95,
-     },
-  imagen: "assets/img/productos/Imagen970.jpeg",
-  stock: 1
-},
                                  {
   nombre: "6285JUEGO DE BLOQUES",
   categoria: "Juguetes",
@@ -4314,7 +4304,7 @@ const productos = [
    "3": 4.95,
      },
   imagen: "assets/img/productos/Imagen1011.jpeg",
-  stock: 7
+  stock: 6
 },
                        {
   nombre: "6338MESA DE BLOQUES DIDÁCTICA 102 PCS",
@@ -4521,7 +4511,7 @@ const productos = [
    "1": 7.95,
      },
   imagen: "assets/img/productos/Imagen1031.jpeg",
-  stock: 7
+  stock: 6
 },
                                    {
   nombre: "6363GEL REFRIGERANTE",
