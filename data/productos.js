@@ -2129,18 +2129,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen665.jpeg",
   stock: 2
 },
-         {
-  nombre: "5867SOPORTE PARA ESCOBAS CON GANCHO",
-  categoria: "Hogar / Cocina",
-  descripcion: "Mantén escobas, trapeadores y utensilios de limpieza siempre organizados y al alcance. ¡Se instala con adhesivo, sin perforar paredes! Ideal para cocina, baño, lavandería o patio. Ahorra espacio y mantén tu hogar más ordenado.",
-  precios: {
-   "1": 3.95,
-   "3": 2.25,
-   "6": 1.95,
-  },
-  imagen: "assets/img/productos/Imagen667.jpeg",
-  stock: 6
-},
                {
   nombre: "5868LLAVERO GRABADORA KWAI",
   categoria: "Accesorios",
@@ -4293,7 +4281,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen1010.jpeg",
-  stock: 2
+  stock: 1
 },
                        {
   nombre: "6337COBERTOR NAVIDEÑO PARA LICUADORA",
