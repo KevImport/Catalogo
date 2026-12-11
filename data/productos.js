@@ -4505,14 +4505,13 @@ const productos = [
                                    {
   nombre: "6365PELUCHE DE GRADUACIÓN",
   categoria: "Juguetes",
-  descripcion: "Tiernos peluches con toga, birrete y diploma incluido. ¡El regalo perfecto para celebrar grandes logros y crear recuerdos inolvidables!. Despacho surtido",
+  descripcion: "Tiernos peluche de perrito con toga, birrete y diploma incluido. ¡El regalo perfecto para celebrar grandes logros y crear recuerdos inolvidables!. Despacho surtido",
   precios: {
    "1": 8.95,
    "3": 7.95,
-   "12": 7.55,
      },
   imagen: "assets/img/productos/Imagen1033.jpeg",
-  stock: 12
+  stock: 8
 },
                                     {
   nombre: "6366PINZA MULTIUSO PARA COCINA",
