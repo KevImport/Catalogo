@@ -4512,7 +4512,7 @@ const productos = [
    "12": 7.55,
      },
   imagen: "assets/img/productos/Imagen1033.jpeg",
-  stock: 64
+  stock: 18
 },
                                     {
   nombre: "6366PINZA MULTIUSO PARA COCINA",
