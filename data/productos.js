@@ -4358,7 +4358,7 @@ const productos = [
    "12": 1.95,
      },
   imagen: "assets/img/productos/Imagen1017.jpeg",
-  stock: 79
+  stock: 67
 },
                             {
   nombre: "6345CARGADOR REDD 67W",
@@ -4425,7 +4425,7 @@ const productos = [
    "12": 3.55,
      },
   imagen: "assets/img/productos/Imagen1023.jpeg",
-  stock: 75
+  stock: 40
 },
                                  {
   nombre: "6354FLY NOVA",
@@ -4512,7 +4512,7 @@ const productos = [
    "12": 7.55,
      },
   imagen: "assets/img/productos/Imagen1033.jpeg",
-  stock: 18
+  stock: 12
 },
                                     {
   nombre: "6366PINZA MULTIUSO PARA COCINA",
