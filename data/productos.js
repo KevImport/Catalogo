@@ -3187,7 +3187,7 @@ const productos = [
    "1": 11.95,
      },
   imagen: "assets/img/productos/Imagen881.jpeg",
-  stock: 3
+  stock: 2
 },
            {
   nombre: "6150SET DE 12 PLASTILINAS",
@@ -4107,7 +4107,7 @@ const productos = [
    "1": 9.95,
      },
   imagen: "assets/img/productos/Imagen988.jpeg",
-  stock: 8
+  stock: 7
 },
               {
   nombre: "6311LIMPIADOR DE LAVADORA",
@@ -4368,7 +4368,7 @@ const productos = [
    "1": 9.90,
      },
   imagen: "assets/img/productos/Imagen1018.jpeg",
-  stock: 5
+  stock: 4
 },
                             {
   nombre: "6346MOLDE DE SILICONA",
@@ -4402,7 +4402,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen1021.jpeg",
-  stock: 51
+  stock: 48
 },
                               {
   nombre: "6349SUPER GLUE - PEGAMENTO INSTANTÁNEO",
@@ -4426,16 +4426,6 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen1023.jpeg",
   stock: 75
-},
-                               {
-  nombre: "6351SHAMPOO INFANTIL 300ML",
-  categoria: "Artículos para bebés",
-  descripcion: "Limpieza suave y delicada con extracto de manzanilla, fórmula hipoalergénica y sin lágrimas para cuidar el cabello de tu bebé.",
-  precios: {
-   "1": 4.95,
-     },
-  imagen: "assets/img/productos/Imagen1024.jpeg",
-  stock: 2
 },
                                  {
   nombre: "6354FLY NOVA",
@@ -4469,7 +4459,7 @@ const productos = [
    "1": 9.50,
      },
   imagen: "assets/img/productos/Imagen1028.jpeg",
-  stock: 14
+  stock: 13
 },
                                    {
   nombre: "6360CONTENEDOR CON 48 CARRITOS",
