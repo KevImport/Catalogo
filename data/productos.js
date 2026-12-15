@@ -2347,7 +2347,7 @@ const productos = [
    "3": 2.95,
   },
   imagen: "assets/img/adicionales/Imagen712.jpeg",
-  stock: 10
+  stock: 8
 },
                 {
   nombre: "5937PEINE ESPEJO SANRIO",
@@ -4002,7 +4002,7 @@ const productos = [
    "3": 4.95,
      },
   imagen: "assets/img/productos/Imagen977.jpeg",
-  stock: 6
+  stock: 5
 },
                                     {
   nombre: "6292REPELENTE ESPIRAL",
