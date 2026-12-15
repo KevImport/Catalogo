@@ -3878,18 +3878,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen961.jpeg",
   stock: 7
 },
-                       {
-  nombre: "6274PERFUME DE MUJER JPS23",
-  categoria: "Higiene / Cuidado Personal",
-  descripcion: "Dupe: Scandal de Jean Paul Gaultier. ¡Enamórate de su aroma inspirado en Scandal y deja una huella irresistible de elegancia y sensualidad!",
-  precios: {
-   "1": 9.95,
-   "3": 8.95,
-     },
-  imagen: "assets/img/productos/Imagen963.jpeg",
-  stock: 4
-},
-                         {
+                           {
   nombre: "6275SET DE 5 LAPICEROS DE COLORES",
   categoria: "Escolar / Papelería",
   descripcion: "Ideal para el colegio, la oficina o tus apuntes, con colores clásicos y un diseño práctico para escribir todos los días.",
