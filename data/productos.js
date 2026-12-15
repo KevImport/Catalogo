@@ -913,7 +913,7 @@ const productos = [
    "6": 0.95,
   },
   imagen: "assets/img/productos/Imagen291.jpeg",
-  stock: 20
+  stock: 10
 },
   {
   nombre: "5287SARTA DE COHETECILLOS",
@@ -924,7 +924,7 @@ const productos = [
    "3": 2.55,
   },
   imagen: "assets/img/productos/Imagen292.jpeg",
-  stock: 12
+  stock: 7
 },
    {
   nombre: "5310KIT DE LIMPIEZA DE OIDOS",
@@ -3864,7 +3864,7 @@ const productos = [
    "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen960.jpeg",
-  stock: 4
+  stock: 3
 },
                    {
   nombre: "6269SOMBRAS DE OJOS #2",
@@ -3972,17 +3972,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen973.jpeg",
   stock: 14
 },
-                                 {
-  nombre: "6288LUCES CASCADA ÁMBAR",
-  categoria: "Navidad / Regalos",
-  descripcion: "Dale un toque cálido, elegante y mágico a tu decoración navideña con estas hermosas luces cascada.",
-  precios: {
-   "1": 7.95,
-     },
-  imagen: "assets/img/productos/Imagen975.jpeg",
-  stock: 2
-},
-                                                               {
+                                {
   nombre: "6291SQUISHY DUMPLING",
   categoria: "Juguetes",
   descripcion: "Divertido squishy de 8.5 cm, suave y adorable, ideal para aliviar el estrés y coleccionar en sus lindos colores.",
@@ -4002,7 +3992,7 @@ const productos = [
    "3": 1.95,
        },
   imagen: "assets/img/productos/Imagen978.jpeg",
-  stock: 10
+  stock: 7
 },
                                       {
   nombre: "6293SILLA PLEGABLE",
