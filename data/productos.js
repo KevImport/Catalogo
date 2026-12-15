@@ -4468,7 +4468,7 @@ const productos = [
    "1": 5.95,
    "3": 4.95,
      },
-  imagen: "assets/img/productos/Imagen1031.jpeg",
+  imagen: "assets/img/productos/Imagen1032.jpeg",
   stock: 36
 },
                                    {
