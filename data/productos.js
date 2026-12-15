@@ -2359,20 +2359,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen713.jpeg",
   stock: 1
 },
-                  {
-  nombre: "5938PELOTA 9´ CON DISEÑOS SANRIO",
-  categoria: "Juguetes",
-  descripcion: "¡Diversión garantizada con tus personajes favoritos! Ideal para jugar, regalar o coleccionar. Material resistente, liviana y perfecta para niños y niñas.",
-  precios: {
-   "1": 3.95,
-   "3": 2.55,
-   "6": 2.25,
-   "12": 1.95,
-  },
-  imagen: "assets/img/productos/Imagen714.jpeg",
-  stock: 33
-},
-                    {
+                     {
   nombre: "5939MINI BANDEJA DE BAMBÚ",
   categoria: "Hogar / Cocina",
   descripcion: "Perfecta para servir café, postres, piqueos o decorar tus espacios. Medida: 22 × 11 cm | Modelo al azar: rectangular y/o ovalado.",
@@ -2895,17 +2882,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen819.png",
   stock: 20
 },
-            {
-  nombre: "6076SET DE 12 PELOTAS FIESTA",
-  categoria: "Juguetes",
-  descripcion: "¡Diversión asegurada con diseños coloridos y llamativos! Ideales para fiestas, juegos, piñatas, regalos y mucho más. Diseño al azar",
-  precios: {
-   "1": 12.95,
-     },
-  imagen: "assets/img/productos/Imagen823.jpeg",
-  stock: 10
-},
-    {
+     {
   nombre: "6079PACK 4 LIBROS MÁGICOS MONTESSORI",
   categoria: "Escolar / Papelería",
   descripcion: "Aprende trazos, números, figuras y lógica de forma divertida y práctica. Reutilizables y borrables, ¡para practicar una y otra vez!",
@@ -4139,16 +4116,6 @@ const productos = [
   stock: 9
 }, 
                    {
-  nombre: "6321CARRO ACROBÁTICO CON CONTROL REMOTO",
-  categoria: "Juguetes",
-  descripcion: "¡Diversión sobre ruedas! Realiza giros, vueltas y acrobacias increíbles con este espectacular carrito teledirigido.",
-  precios: {
-   "1": 25.90,
-     },
-  imagen: "assets/img/productos/Imagen997.jpeg",
-  stock: 5
-}, 
-                   {
   nombre: "6322TIMBRE INALÁMBRICO PARA PUERTA",
   categoria: "Hogar / Cocina",
   descripcion: "¡Avisa la llegada de tus visitas de forma práctica y cómoda! Fácil de instalar, sin cables y perfecto para el hogar u oficina.",
@@ -4230,7 +4197,7 @@ const productos = [
    "1": 13.90,
      },
   imagen: "assets/img/productos/Imagen1007.jpeg",
-  stock: 22
+  stock: 7
 }, 
                        {
   nombre: "6334METRALLETA DE HIDROGEL CON LÁSER",
@@ -4240,7 +4207,7 @@ const productos = [
    "1": 26.90,
      },
   imagen: "assets/img/productos/Imagen1008.jpeg",
-  stock: 19
+  stock: 9
 }, 
                        {
   nombre: "6336RAQUETA ELÉCTRICA MATA MOSQUITOS",
