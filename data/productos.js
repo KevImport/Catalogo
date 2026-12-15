@@ -2993,16 +2993,6 @@ const productos = [
   stock: 2
 },
              {
-  nombre: "6114SET DE 3 TAPERS DE ALMACENAMIENTO",
-  categoria: "Hogar / Cocina",
-  descripcion: "Ideal para organizar y conservar tus alimentos de forma práctica. Perfectos para cocina, refrigeradora y llevar tus comidas. Color al azar",
-  precios: {
-   "1": 7.95,
-     },
-  imagen: "assets/img/productos/Imagen855.jpeg",
-  stock: 1
-},
-             {
   nombre: "6118CALENDARIO NAVIDEÑO",
   categoria: "Navidad / Regalos",
   descripcion: "Decora tu hogar y vive la magia de contar los días hasta Navidad con este hermoso diseño. Ideal para decorar y regalar, ¡un detalle navideño que encantará a todos! Diseño al azar.",
