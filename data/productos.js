@@ -3403,19 +3403,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen907.png",
   stock: 19
 },
-           {
-  nombre: "6191BOLSAS TRANSPARENTES NAVIDEÑAS",
-  categoria: "Navidad / Regalos",
-  descripcion: "Ideales para presentar tus regalos y dulces navideños. Medida: 25 x 20 x 8 cm. Diseños al azar.",
-  precios: {
-   "1": 2.95,
-   "3": 2.05,
-   "6": 1.85,
-   "12": 1.65,
-     },
-  imagen: "assets/img/productos/Imagen908.jpeg",
-  stock: 54
-},
   {
   nombre: "6062PASTILLA PARA TANQUE",
   categoria: "Hogar / Cocina",
