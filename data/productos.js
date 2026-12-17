@@ -3123,16 +3123,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen876.jpeg",
   stock: 5
 },
-       {
-  nombre: "6144SET DE BAÑO NAVIDEÑO x 3 PIEZAS",
-  categoria: "Navidad / Regalos",
-  descripcion: "Dale un toque navideño y acogedor a tu baño con este lindo set de 3 piezas. Ideal para decorar tu hogar y disfrutar de la magia de la Navidad. Diseño al azar.",
-  precios: {
-   "1": 8.95,
-     },
-  imagen: "assets/img/productos/Imagen877.jpeg",
-  stock: 2
-},
          {
   nombre: "6147CUBIERTA PARA PLATOS",
   categoria: "Hogar / Cocina",
@@ -3146,17 +3136,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen880.jpeg",
   stock: 15
 },
-           {
-  nombre: "6149SET DE 12 BOLSAS NAVIDEÑAS REUTILIZABLES",
-  categoria: "Navidad / Regalos",
-  descripcion: "¡Dale un toque especial a tus regalos con diseños navideños llenos de alegría! Prácticas y reutilizables, ideales para regalar y sorprender esta Navidad. Medida: 23 × 21 × 12 cm",
-  precios: {
-   "1": 11.95,
-     },
-  imagen: "assets/img/productos/Imagen881.jpeg",
-  stock: 2
-},
-           {
+              {
   nombre: "6150SET DE 12 PLASTILINAS",
   categoria: "Escolar / Papelería",
   descripcion: "12 colores vibrantes, suaves y fáciles de moldear para crear figuras increíbles. Ideal para estimular la creatividad y disfrutar de horas de diversión.",
