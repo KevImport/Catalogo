@@ -96,10 +96,9 @@ const productos = [
   precios: {
     "1": 3.95,
     "3": 2.25,
-    "6": 1.95,
   },
   imagen: "assets/img/productos/Imagen58.jpg",
-  stock: 6
+  stock: 3
 },
 {
   nombre: "4547CORTADOR DE PASTILLA",
@@ -890,7 +889,7 @@ const productos = [
    "10": 0.95,
   },
   imagen: "assets/img/productos/Imagen288.jpeg",
-  stock: 24
+  stock: 19
 },
   {
   nombre: "5284CEPILLO DE VAPORIZADOR DE MASCOTAS",
@@ -904,18 +903,6 @@ const productos = [
   stock: 3
 },
  {
-  nombre: "5286CAJITA TRONADORES",
-  categoria: "Pirotecnicos",
-  descripcion: "Presentación: Cajita con 50 tronadores. Los clásicos truquitos explosivos que hacen “¡pop!” al lanzarlos. Diversión segura para chicos y grandes. Perfecto para cumpleaños, reuniones y celebraciones especiales.",
-  precios: {
-   "1": 2.95,
-   "3": 1.25,
-   "6": 0.95,
-  },
-  imagen: "assets/img/productos/Imagen291.jpeg",
-  stock: 10
-},
-  {
   nombre: "5287SARTA DE COHETECILLOS",
   categoria: "Pirotecnicos",
   descripcion: "Encender la mecha y apartarse a una distancia moderada. Se sugiere emplearse bajo la supervisión de un adulto.",
@@ -1251,7 +1238,7 @@ const productos = [
    "3": 2.55,
      },
   imagen: "assets/img/productos/Imagen403.jpg",
-  stock: 7
+  stock: 4
 },
           {
   nombre: "5446SET SORBETES REUTILIZABLES + CEPILLO DE LIMPIEZA",
@@ -1531,10 +1518,9 @@ const productos = [
    "1": 4.95,
    "3": 3.55,
    "6": 3.25,
-   "12": 2.95,
        },
   imagen: "assets/img/productos/Imagen516.jpeg",
-  stock: 12
+  stock: 10
 },
      {
   nombre: "5622SET DE 12 COLORES LICENCIA DISNEY",
@@ -1790,10 +1776,9 @@ const productos = [
   precios: {
    "1": 3.95,
    "3": 2.95,
-   "6": 2.65,
        },
   imagen: "assets/img/productos/Imagen580.jpeg",
-  stock: 4
+  stock: 3
 },
     {
   nombre: "5716RODILLO QUITAPELUSA",
@@ -1889,12 +1874,12 @@ const productos = [
                {
   nombre: "5765COLLAR EQUIPO",
   categoria: "Accesorios",
-  descripcion: "¡Atención hinchas de corazón! Tenemos el collar perfecto para lucir. Ya sea que alienta a Alianza Lima o Sporting Cristal, este collar está hecho para ti. Ideal para llevar el escudo en el pecho con orgullo. ¡Hazlo parte de tu estilo diario!. Se elige: (Alianza o Cristal), color al azar.",
+  descripcion: "¡Atención hinchas de corazón! Tenemos el collar perfecto para lucir. DISPONIBLE: Sporting Cristal, este collar está hecho para ti. Ideal para llevar el escudo en el pecho con orgullo. ¡Hazlo parte de tu estilo diario!. Se elige: (Alianza o Cristal), color al azar.",
   precios: {
    "1": 7.95,
        },
   imagen: "assets/img/productos/Imagen606.jpeg",
-  stock: 2
+  stock: 1
 },
   {
   nombre: "5770DEPILADOR NASAL",
@@ -1965,7 +1950,7 @@ const productos = [
    "12": 1.95,
     },
   imagen: "assets/img/productos/Imagen616.jpeg",
-  stock: 36
+  stock: 33
 },
                         {
   nombre: "5790PELUCHE PANDITA",
@@ -2135,7 +2120,7 @@ const productos = [
    "3": 6.95,
   },
   imagen: "assets/img/productos/Imagen668.jpeg",
-  stock: 9
+  stock: 6
 },
                       {
   nombre: "5875CINTA DE EMBALAJE 400 YARDAS",
@@ -2246,7 +2231,7 @@ const productos = [
    "3": 4.55,
   },
   imagen: "assets/img/productos/Imagen694.jpeg",
-  stock: 4
+  stock: 3
 },
              {
   nombre: "5903KIT DE 5 BANDAS ELÁSTICAS DE RESISTENCIA",
@@ -2300,7 +2285,7 @@ const productos = [
    "1": 6.95,
   },
   imagen: "assets/img/productos/Imagen704.jpeg",
-  stock: 5
+  stock: 2
 },
               {
   nombre: "5919LLAVERO CEREZA",
@@ -2325,16 +2310,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen708.jpeg",
   stock: 5
 },
-               {
-  nombre: "5931MOUSE PAD XL CON ATAJOS",
-  categoria: "Escolar / Papelería",
-  descripcion: "Medida: 80 x 30 cm | Optimiza tu trabajo o estudio con este mouse pad XL que incluye atajos de teclado. Superficie amplia, antideslizante y perfecta para una mayor comodidad.",
-  precios: {
-   "1": 7.95,
-  },
-  imagen: "assets/img/productos/Imagen711.jpeg",
-  stock: 1
-},
                 {
   nombre: "5936SQUISH DONA ANTIESTRÉS",
   categoria: "Juguetes",
@@ -2344,7 +2319,7 @@ const productos = [
    "3": 2.95,
   },
   imagen: "assets/img/adicionales/Imagen712.jpeg",
-  stock: 8
+  stock: 5
 },
                 {
   nombre: "5937PEINE ESPEJO SANRIO",
@@ -2588,7 +2563,7 @@ const productos = [
   stock: 6
 },
   {
-  nombre: "6003SCAJITA ORGANIZADORA",
+  nombre: "6003CAJITA ORGANIZADORA",
   categoria: "Hogar / Cocina",
   descripcion: "Mantén tus accesorios, manualidades y pequeños objetos siempre ordenados y a la vista. Práctica, versátil y con divisores ajustables para organizar como quieras.",
   precios: {
@@ -2596,7 +2571,7 @@ const productos = [
    "3": 1.95,
      },
   imagen: "assets/img/productos/Imagen760.jpeg",
-  stock: 12
+  stock: 9
 },
     {
   nombre: "6004CINTA IMPERMEABLE DE BUTILO",
@@ -2854,7 +2829,7 @@ const productos = [
    "1": 7.95,
      },
   imagen: "assets/img/productos/Imagen814.jpeg",
-  stock: 4
+  stock: 3
 },
        {
   nombre: "6071PACK DE 8 BARRAS DE SILICONA",
@@ -2943,7 +2918,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen852.jpeg",
-  stock: 20
+  stock: 17
 },
                     {
   nombre: "6112CARRITO ORGANIZADOR DE 3 NIVELES",
@@ -3050,7 +3025,7 @@ const productos = [
    "6": 2.95,
      },
   imagen: "assets/img/productos/Imagen870.jpeg",
-  stock: 23
+  stock: 22
 },
                               {
   nombre: "6135CAJA VANITY",
@@ -3678,10 +3653,9 @@ const productos = [
   descripcion: "Ilumina tus espacios en casa, trabajo o campamento con esta práctica barra de luz. ¡Fácil de colocar y llevar a donde la necesites! Medida: 32 x 4 cm. Tipo: Recargable",
   precios: {
    "1": 6.95,
-   "3": 5.95,
      },
   imagen: "assets/img/productos/Imagen952.jpeg",
-  stock: 4
+  stock: 2
 },
              {
   nombre: "6254PACK DE 4 MINI RUEDAS GIRATORIAS",
