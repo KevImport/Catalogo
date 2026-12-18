@@ -4108,16 +4108,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen1012.jpeg",
   stock: 21
 },
-                       {
-  nombre: "6339DRONE E99 PRO",
-  categoria: "Juguetes",
-  descripcion: "Divertido drone E99 con cámara y control remoto, ideal para disfrutar emocionantes vuelos, explorar desde las alturas y regalar momentos de diversión.",
-  precios: {
-   "1": 39.90,
-     },
-  imagen: "assets/img/productos/Imagen1013.jpeg",
-  stock: 2
-},
                          {
   nombre: "PELUCHE WINNIE POOH 80cm",
   categoria: "Juguetes",
@@ -4266,16 +4256,6 @@ const productos = [
   stock: 13
 },
                                    {
-  nombre: "6360CONTENEDOR CON 48 CARRITOS",
-  categoria: "Juguetes",
-  descripcion: "¡Diversión sobre ruedas! Incluye 48 carritos en un contenedor para guardar, organizar y llevarlos a todas partes.",
-  precios: {
-   "1": 35.90,
-     },
-  imagen: "assets/img/productos/Imagen1029.jpeg",
-  stock: 2
-},
-                                  {
   nombre: "6361CONSOLA RETRO",
   categoria: "Juguetes",
   descripcion: "Revive la emoción de los clásicos juegos retro. Incluye 2 mandos para jugar en compañía. ¡Diversión y nostalgia en un solo equipo!",
