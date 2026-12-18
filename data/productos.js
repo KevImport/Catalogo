@@ -4221,18 +4221,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen1023.jpeg",
   stock: 40
 },
-                                 {
-  nombre: "6354FLY NOVA",
-  categoria: "Juguetes",
-  descripcion: "Diviértete con esta esfera voladora con luces LED brillantes. Se controla fácilmente con la mano, ideal para juegos en grupo.",
-  precios: {
-   "1": 9.95,
-   "1": 8.95,
-     },
-  imagen: "assets/img/productos/Imagen1026.jpeg",
-  stock: 4
-},
-                                {
+                                  {
   nombre: "6355VISERA SPORT",
   categoria: "Hogar / Cocina",
   descripcion: "Protege tu rostro del sol con estilo, ideal para hacer deporte, salir a caminar o disfrutar al aire libre. Color al azar.",
