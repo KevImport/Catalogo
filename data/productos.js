@@ -3334,17 +3334,6 @@ const productos = [
   stock: 24
 },
   {
-  nombre: "6193SET DE 8 MARCADORES DOBLE TRAZO",
-  categoria: "Escolar / Papelería",
-  descripcion: "¡Destaca tus apuntes y manualidades con estos increíbles marcadores de doble línea! Escribe con un deslumbrante centro metálico plateado mientras creas automáticamente un borde de color único con cada trazo.",
-  precios: {
-   "1": 7.95,
-   "3": 6.95,
-     },
-  imagen: "assets/img/productos/Imagen909.jpeg",
-  stock: 6
-},
-  {
   nombre: "6195DESINFECTANTE DE MANOS EN SPRAY",
   categoria: "Higiene / Cuidado Personal",
   descripcion: "Elimina bacterias al instante sin necesidad de agua. Secado rápido, práctico para llevar a todos lados.",
@@ -4183,7 +4172,7 @@ const productos = [
    "1": 9.90,
      },
   imagen: "assets/img/productos/Imagen1018.jpeg",
-  stock: 4
+  stock: 2
 },
                             {
   nombre: "6346MOLDE DE SILICONA",
@@ -4456,7 +4445,7 @@ const productos = [
    "1": 25.90,
      },
   imagen: "assets/img/Imagen1046.jpeg",
-  stock: 6
+  stock: 5
 },
                        {
   nombre: "6382ESPADA ABRE PORTALES",
