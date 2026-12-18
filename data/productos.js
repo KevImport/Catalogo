@@ -4342,7 +4342,7 @@ const productos = [
   stock: 24
 },
                                     {
-  nombre: "6367JUEGO STOP ELECTRONICO - BASTA",
+  nombre: "6380JUEGO STOP ELECTRONICO - BASTA",
   categoria: "Juguetes",
   descripcion: "¡Pon a prueba tu rapidez mental! Diviértete respondiendo, jugando y compitiendo en familia con este entretenido juego electrónico.",
   precios: {
@@ -4350,5 +4350,134 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen1035.jpeg",
   stock: 13
+},
+                                     {
+  nombre: "6369FILTRO PARA CAFÉ REUTILIZABLE",
+  categoria: "Hogar / Cocina",
+  descripcion: "Prepara tu café favorito con un filtrado eficiente, malla fina y diseño fácil de limpiar. ¡Incluye cucharita dosificadora!",
+  precios: {
+   "1": 4.95,
+   "3": 3.55,
+   "6": 3.25,
+     },
+  imagen: "assets/img/Imagen1036.jpeg",
+  stock: 10
+},
+                                     {
+  nombre: "6370JUEGO DE LABERINTO CANICAS - 155 PIEZAS",
+  categoria: "Juguetes",
+  descripcion: "¡Construye increíbles pistas y crea recorridos llenos de diversión! Estimula la creatividad, concentración y motricidad.",
+  precios: {
+   "1": 19.90,
+     },
+  imagen: "assets/img/Imagen1037.jpeg",
+  stock: 6
+},
+                                     {
+  nombre: "6371JUGUETE PLIM PLIM",
+  categoria: "Juguetes",
+  descripcion: "Divertido juguete de Plim Plim con música y luces para entretener a los pequeños. ¡Funciona con pilas!",
+  precios: {
+   "1": 22.90,
+     },
+  imagen: "assets/img/Imagen1038.jpeg",
+  stock: 3
+},
+                                      {
+  nombre: "6372CAJA DE 20 REPELENTES FLORESTA FAMILIAR",
+  categoria: "Higiene / Cuidado Personal",
+  descripcion: "Protección para toda la familia con DEET 7.5%. Con aloe vera, no graso y de larga duración.",
+  precios: {
+   "1": 9.95,
+     },
+  imagen: "assets/img/Imagen1039.jpeg",
+  stock: 2
+},
+                                      {
+  nombre: "6373ENCENDEDOR RECARGABLE DE COCINA",
+  categoria: "Hogar / Cocina",
+  descripcion: "Olvídate del gas y los fósforos con su cuello, es flexible 360° que llega a cualquier lugar. Recarga por USB y supervisa la batería con sus luces LED. ¡Seguro, ecológico y resistente al viento!",
+  precios: {
+   "1": 4.95,
+   "3": 3.95,
+   "6": 3.75,
+     },
+  imagen: "assets/img/Imagen1040.jpeg",
+  stock: 6
+},
+                                       {
+  nombre: "6373ENCENDEDOR RECARGABLE DE COCINA",
+  categoria: "Hogar / Cocina",
+  descripcion: "Olvídate del gas y los fósforos con su cuello, es flexible 360° que llega a cualquier lugar. Recarga por USB y supervisa la batería con sus luces LED. ¡Seguro, ecológico y resistente al viento!",
+  precios: {
+   "1": 4.95,
+   "3": 3.95,
+   "6": 3.75,
+     },
+  imagen: "assets/img/Imagen1040.jpeg",
+  stock: 6
+},
+                                       {
+  nombre: "6374CUBETA PARA HIELO CON TAPA",
+  categoria: "Hogar / Cocina",
+  descripcion: "Prepara y conserva tus cubitos de hielo fácilmente, con diseño práctico, flexible y tapa para mayor higiene.",
+  precios: {
+   "1": 4.95,
+   "3": 3.95,
+   "6": 3.75,
+   "12": 3.55,
+     },
+  imagen: "assets/img/Imagen1041.jpeg",
+  stock: 18
+},
+                        {
+  nombre: "6375SET DE 48 PLUMONES ACRÍLICOS",
+  categoria: "Escolar / Papelería",
+  descripcion: "Dale vida a tus creaciones con 48 colores intensos y excelente cobertura, ideales para pintar sobre múltiples superficies.",
+  precios: {
+   "1": 18.90,
+     },
+  imagen: "assets/img/Imagen1042.jpeg",
+  stock: 7
+},
+                     {
+  nombre: "6378MINI MOPA PLEGABLE",
+  categoria: "Hogar / Cocina",
+  descripcion: "¡Limpia al instante, es compacta y súper práctica para tu hogar!",
+  precios: {
+   "1": 2.50,
+     },
+  imagen: "assets/img/Imagen1043.png",
+  stock: 10
+},
+                      {
+  nombre: "6379LÁMPARA TÁCTIL ELEGANTE",
+  categoria: "Hogar / Cocina",
+  descripcion: "Dale un toque de lujo y calidez a tus espacios con estos hermosos diseños iluminados.",
+  precios: {
+   "1": 13.95,
+     },
+  imagen: "assets/img/Imagen1044.jpeg",
+  stock: 11
+},
+                      {
+  nombre: "6381SÁBANA NANCY 2 PLAZAS",
+  categoria: "Hogar / Cocina",
+  descripcion: "Incluye 4 piezas: sábana para colchón, sobre sábana y dos fundas de almohada.",
+  precios: {
+   "1": 25.90,
+     },
+  imagen: "assets/img/Imagen1046.jpeg",
+  stock: 6
+},
+                       {
+  nombre: "6382ESPADA ABRE PORTALES",
+  categoria: "Juguetes",
+  descripcion: "¡Vive emocionantes aventuras con esta increíble espada que simula abrir portales! Ideal para juegos, diversión y pequeños fanáticos de la fantasía.",
+  precios: {
+   "1": 39.90,
+     },
+  imagen: "assets/img/Imagen1047.jpeg",
+  stock: 2
 },
   ];
