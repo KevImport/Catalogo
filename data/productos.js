@@ -2875,16 +2875,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen828.jpeg",
   stock: 4
 },
-        {
-  nombre: "COMBO CREATIVO",
-  categoria: "Combos",
-  descripcion: "¡COMBO CREATIVO DE 84 PLUMONES! 60 acrílicos + 12 glitter + 12 mágicos. ¡Perfectos para dibujos, lettering, manualidades y proyectos escolares!",
-  precios: {
-   "1": 39.90,
-     },
-  imagen: "assets/img/productos/Imagen832.jpeg",
-  stock: 1
-},
   {
   nombre: "6098ROLLO FILM PARA ALIMENTOS",
   categoria: "Hogar / Cocina",
@@ -3352,7 +3342,7 @@ const productos = [
    "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen909.jpeg",
-  stock: 8
+  stock: 6
 },
   {
   nombre: "6195DESINFECTANTE DE MANOS EN SPRAY",
@@ -3535,12 +3525,12 @@ const productos = [
              {
   nombre: "6226CORRAL HEXAGONAL",
   categoria: "Artículos para bebés",
-  descripcion: "Espacio amplio y seguro para que tu pequeño juegue y se divierta cómodamente. Ideal para mantener sus juguetes y su área de juego organizados. Colores: Rojo, Plateado, Azul y Negro.",
+  descripcion: "Espacio amplio y seguro para que tu pequeño juegue y se divierta cómodamente. Ideal para mantener sus juguetes y su área de juego organizados. Colores: Rojo y celeste.",
   precios: {
-   "1": 49.95,
+   "1": 49.90,
      },
   imagen: "assets/img/productos/Imagen934.jpeg",
-  stock: 4
+  stock: 2
 },
               {
   nombre: "6212SET LONCHERA CHERRY",
@@ -4294,7 +4284,7 @@ const productos = [
    "1": 35.90,
      },
   imagen: "assets/img/productos/Imagen1029.jpeg",
-  stock: 3
+  stock: 2
 },
                                   {
   nombre: "6361CONSOLA RETRO",
