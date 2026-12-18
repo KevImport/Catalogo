@@ -3305,7 +3305,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen906.jpeg",
-  stock: 5
+  stock: 2
 },
           {
   nombre: "6183DESATORADOR DE TUBERÍAS",
