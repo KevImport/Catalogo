@@ -4325,7 +4325,7 @@ const productos = [
    "3": 4.95,
      },
   imagen: "assets/img/productos/Imagen1032.jpeg",
-  stock: 36
+  stock: 9
 },
                                    {
   nombre: "6365PELUCHE DE GRADUACIÓN",
