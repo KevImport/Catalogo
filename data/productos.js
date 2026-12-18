@@ -990,19 +990,18 @@ const productos = [
    "3": 6.95,
   },
   imagen: "assets/img/productos/Imagen320.png",
-  stock: 12
+  stock: 11
 },
   {
   nombre: "5326FIGURA LED NAVIDEÑA - 1 PIEZA",
   categoria: "Navidad / Regalos",
   descripcion: "Ideal para la decoración de la sala, dormitorio, etc. Se adhiere con su ventosa. Material: Plástico",
   precios: {
-   "1": 5.95,
-   "3": 4.95,
-   "6": 4.65,
+   "1": 4.95,
+   "3": 3.55,
   },
   imagen: "assets/img/productos/Imagen321.jpeg",
-  stock: 25
+  stock: 11
 },
   {
   nombre: "5331DOMINÓ CLÁSICO",
@@ -1249,12 +1248,10 @@ const productos = [
   descripcion: "Refresca al instante al mojarla y escurrirla. Ideal para deporte, gimnasio o días de calor. Ligera, reutilizable y fácil de llevar.",
   precios: {
    "1": 3.55,
-   "3": 2.15,
-   "6": 1.85,
-   "12": 1.55,
+   "3": 2.55,
      },
   imagen: "assets/img/productos/Imagen403.jpg",
-  stock: 13
+  stock: 7
 },
           {
   nombre: "5446SET SORBETES REUTILIZABLES + CEPILLO DE LIMPIEZA",
@@ -1852,7 +1849,7 @@ const productos = [
    "6": 2.65,
        },
   imagen: "assets/img/productos/Imagen592.jpeg",
-  stock: 18
+  stock: 8
 },
             {
   nombre: "5758LIBRO MÁGICO",
@@ -2532,7 +2529,7 @@ const productos = [
    "3": 7.95,
      },
   imagen: "assets/img/productos/Imagen744.jpeg",
-  stock: 9
+  stock: 7
 },
                  {
   nombre: "5989SET DE 11 PIEZAS PARA FIESTAS",
@@ -2913,17 +2910,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen832.jpeg",
   stock: 1
 },
-               {
-  nombre: "6093LÁPIZ DE COLORES INFINITOS – 12 PUNTAS INTERCAMBIABLES",
-  categoria: "Escolar / Papelería",
-  descripcion: "¡Crea y colorea sin límites con sus 12 puntas de diferentes colores! Práctico, divertido y perfecto para llevar a todas partes.",
-  precios: {
-   "1": 3.95,
-   "3": 2.95,
-     },
-  imagen: "assets/img/productos/Imagen838.jpeg",
-  stock: 10
-},  
   {
   nombre: "6098ROLLO FILM PARA ALIMENTOS",
   categoria: "Hogar / Cocina",
@@ -3014,19 +3000,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen860.jpeg",
   stock: 5
 },
-         {
-  nombre: "6125FUNDA DE COJÍN NAVIDEÑA DOBLE CARA",
-  categoria: "Navidad / Regalos",
-  descripcion: "Dale un toque mágico y navideño a tu hogar con estos hermosos diseños. Medida 45 × 45 cm y doble cara, diseño al azar.",
-  precios: {
-   "1": 4.95,
-   "3": 3.95,
-   "6": 3.75,
-   "12": 3.55,
-     },
-  imagen: "assets/img/productos/Imagen864.jpeg",
-  stock: 21
-},
                          {
   nombre: "6127SERUM REVITALIZADOR PANTENE",
   categoria: "Higiene / Cuidado Personal",
@@ -3077,7 +3050,7 @@ const productos = [
    "6": 2.95,
      },
   imagen: "assets/img/productos/Imagen870.jpeg",
-  stock: 24
+  stock: 23
 },
                               {
   nombre: "6135CAJA VANITY",
@@ -3100,7 +3073,7 @@ const productos = [
    "12": 3.05,
      },
   imagen: "assets/img/productos/Imagen873.jpeg",
-  stock: 15
+  stock: 9
 },
              {
   nombre: "6141ORGANIZADOR GANCHO",
@@ -3298,7 +3271,7 @@ const productos = [
    "3": 9.95,
      },
   imagen: "assets/img/productos/Diseño899.jpeg",
-  stock: 5
+  stock: 3
 },
  {
   nombre: "6173TOMATODO SHAKER 500 ML",
@@ -3342,10 +3315,9 @@ const productos = [
    "1": 5.95,
    "3": 4.55,
    "6": 4.25,
-   "12": 3.95,
      },
   imagen: "assets/img/productos/Imagen904.png",
-  stock: 12
+  stock: 9
 },
           {
   nombre: "6181GNOMO NAVIDEÑO COLGANTE",
@@ -3368,7 +3340,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen906.jpeg",
-  stock: 7
+  stock: 5
 },
           {
   nombre: "6183DESATORADOR DE TUBERÍAS",
@@ -3416,7 +3388,8 @@ const productos = [
    "3": 7.95,
      },
   imagen: "assets/img/productos/Imagen910.jpeg",
-  stock: 12
+  stock: 7
+   
 },
   {
   nombre: "6196MANTEL NAVIDEÑO DE PLÁSTICO",
@@ -3428,7 +3401,7 @@ const productos = [
    "6": 2.75,
      },
   imagen: "assets/img/productos/Imagen911.jpeg",
-  stock: 11
+  stock: 10
 },
   {
   nombre: "6197FLORERO MODERNO",
@@ -3472,10 +3445,9 @@ const productos = [
   precios: {
    "1": 4.95,
    "3": 3.75,
-   "6": 3.55,
      },
   imagen: "assets/img/productos/Imagen917.png",
-  stock: 12
+  stock: 5
 },
      {
   nombre: "6203DESMAQUILLANTE MÁGICO HECHIZO DE ARROZ",
@@ -3485,7 +3457,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen918.png",
-  stock: 7
+  stock: 6
 },
      {
   nombre: "6205SET DE PLUMONES NEONES",
@@ -3505,10 +3477,9 @@ const productos = [
    "1": 4.95,
    "3": 3.85,
    "6": 3.55,
-   "12": 3.25,
      },
   imagen: "assets/img/productos/Imagen921.jpeg",
-  stock: 16
+  stock: 11
 },
        {
   nombre: "6207PACK DE 25 SOPORTES ADHESIVOS",
@@ -3529,7 +3500,7 @@ const productos = [
    "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen923.jpeg",
-  stock: 17
+  stock: 15
 },
        {
   nombre: "6209PAPEL FOTOGRÁFICO A4",
@@ -3541,19 +3512,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen924.jpeg",
   stock: 1
 },
-       {
-  nombre: "6210RUBOR EN PERLAS",
-  categoria: "Belleza / Cosmética",
-  descripcion: "Aporta un toque de color y luminosidad a tus mejillas para un acabado radiante y natural. ¡Luce un rostro fresco, hermoso y con un brillo encantador!",
-  precios: {
-   "1": 4.95,
-   "3": 3.55,
-   "6": 3.25,
-     },
-  imagen: "assets/img/productos/Imagen925.jpeg",
-  stock: 5
-},
-       {
+        {
   nombre: "6211ILUMINADOR EN PERLAS",
   categoria: "Belleza / Cosmética",
   descripcion: "Realza tu belleza con un brillo radiante y luminoso para un acabado espectacular. ¡Dale a tu rostro ese toque de luz que enamora!",
@@ -3563,7 +3522,7 @@ const productos = [
    "6": 3.25,
      },
   imagen: "assets/img/productos/Imagen926.jpeg",
-  stock: 8
+  stock: 6
 },
             {
   nombre: "6215GORRA PARA BEBÉ",
@@ -3576,7 +3535,7 @@ const productos = [
    "12": 2.55,
      },
   imagen: "assets/img/productos/Imagen928.jpeg",
-  stock: 28
+  stock: 25
 },
            {
   nombre: "6219SET DE 12 BOLSAS DE PAPEL",
@@ -3690,7 +3649,7 @@ const productos = [
    "1": 7.95,
      },
   imagen: "assets/img/productos/Imagen949.jpeg",
-  stock: 2
+  stock: 1
 },
            {
   nombre: "6250MINI BATIDOR",
@@ -3947,19 +3906,8 @@ const productos = [
    "3": 3.95,
      },
   imagen: "assets/img/productos/Imagen980.jpeg",
-  stock: 13
-},
-                                          {
-  nombre: "6298GUIRNALDA SOLAR ÁMBAR DE 10 FOCOS",
-  categoria: "Navidad / Regalos",
-  descripcion: "Ilumina tus espacios con una cálida y acogedora luz ámbar. Funciona con energía solar, ideal para decorar patios, jardines, terrazas y más.",
-  precios: {
-   "1": 13.95,
-     },
-  imagen: "assets/img/productos/Imagen982.jpeg",
-  stock: 5
-},
-                                          {
+  stock: 7
+},                                          {
   nombre: "6302SET DE 10 PROTECTORES DE HORNILLA",
   categoria: "Hogar / Cocina",
   descripcion: "Mantén tu cocina limpia y libre de grasa, protegiendo la superficie de salpicaduras y suciedad.",
