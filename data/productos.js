@@ -4393,18 +4393,6 @@ const productos = [
   imagen: "assets/img/Imagen1039.jpeg",
   stock: 2
 },
-                                      {
-  nombre: "6373ENCENDEDOR RECARGABLE DE COCINA",
-  categoria: "Hogar / Cocina",
-  descripcion: "Olvídate del gas y los fósforos con su cuello, es flexible 360° que llega a cualquier lugar. Recarga por USB y supervisa la batería con sus luces LED. ¡Seguro, ecológico y resistente al viento!",
-  precios: {
-   "1": 4.95,
-   "3": 3.95,
-   "6": 3.75,
-     },
-  imagen: "assets/img/Imagen1040.jpeg",
-  stock: 6
-},
                                        {
   nombre: "6373ENCENDEDOR RECARGABLE DE COCINA",
   categoria: "Hogar / Cocina",
