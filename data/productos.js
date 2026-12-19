@@ -3891,7 +3891,7 @@ const productos = [
    "1": 25.90,
      },
   imagen: "assets/img/productos/Imagen994.jpeg",
-  stock: 7
+  stock: 5
 },
                                              {
   nombre: "6306MANTEL ROJO NAVIDEÑO 150 × 250cm",
@@ -4077,17 +4077,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen1008.jpeg",
   stock: 9
 }, 
-                       {
-  nombre: "6336RAQUETA ELÉCTRICA MATA MOSQUITOS",
-  categoria: "Hogar / Cocina",
-  descripcion: "¡Despídete de los molestos insectos! Elimina mosquitos y moscas al contacto, sin químicos y con malla de alta densidad. Color al azar",
-  precios: {
-   "1": 8.95,
-     },
-  imagen: "assets/img/productos/Imagen1010.jpeg",
-  stock: 1
-},
-                       {
+                         {
   nombre: "6337COBERTOR NAVIDEÑO PARA LICUADORA",
   categoria: "Navidad",
   descripcion: "Protege y decora tu licuadora con un lindo diseño navideño, ideal para darle un toque festivo y acogedor a tu cocina. Diseño al azar.",
