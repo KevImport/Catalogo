@@ -503,7 +503,7 @@ const productos = [
     "6": 3.65,
   },
   imagen: "assets/img/productos/Imagen146.jpg",
-  stock: 6
+  stock: 3
 },
 {
   nombre: "4648PESTAÑAS POSTIZAS",
@@ -1918,16 +1918,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen609.jpeg",
   stock: 12
 },
-         {
-  nombre: "5777KIT TERMO CON TAZAS",
-  categoria: "Hogar / Cocina",
-  descripcion: "¡Práctico, útil y listo para usar!  Termo de 500 ML con 3 tazas para disfrutar tus bebidas frías o calientes en el trabajo, estudio o viaje. Color al azar",
-  precios: {
-   "1": 7.90,
-       },
-  imagen: "assets/img/productos/Imagen611.jpeg",
-  stock: 2
-},
             {
   nombre: "5780PARCHE LEON",
   categoria: "Higiene / Cuidado Personal",
@@ -2006,10 +1996,9 @@ const productos = [
   precios: {
    "1": 3.95,
    "3": 2.95,
-   "6": 2.65,
   },
   imagen: "assets/img/productos/Imagen627.jpeg",
-  stock: 8
+  stock: 5
 },
           {
   nombre: "5823TABLERO LED PARA MENSAJES",
@@ -2187,7 +2176,7 @@ const productos = [
    "3": 6.95,
   },
   imagen: "assets/img/productos/Imagen686.jpeg",
-  stock: 9
+  stock: 6
 },
     {
   nombre: "5891BOXER PARA NIÑOS",
@@ -2222,18 +2211,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen691.jpeg",
   stock: 6
 },
-            {
-  nombre: "5902ROMPECABEZAS 100 PIEZAS",
-  categoria: "Juguetes",
-  descripcion: "¡Diviértete en grande con tus personajes favoritos y arma estos increíbles rompecabezas. Su tamaño de 33 x 48 cm es perfecto para decorar tu habitación o compartir momentos geniales en familia. Modelo al azar.",
-  precios: {
-   "1": 5.95,
-   "3": 4.55,
-  },
-  imagen: "assets/img/productos/Imagen694.jpeg",
-  stock: 3
-},
-             {
+              {
   nombre: "5903KIT DE 5 BANDAS ELÁSTICAS DE RESISTENCIA",
   categoria: "Higiene / Cuidado Personal",
   descripcion: "Entrena en casa, en el gimnasio o donde quieras. Fortalece brazos, piernas, glúteos, abdomen y hombros con diferentes niveles de resistencia. Ideales para yoga, pilates, rehabilitación, estiramientos y entrenamiento funcional. Lleva tu rutina a otro nivel.",
@@ -2399,10 +2377,9 @@ const productos = [
   descripcion: "Transforma el juego en pura diversión con este set de belleza mágico y no tóxico! Sorprende a las más pequeñas con maquillaje infantil. Diseño al azar.",
   precios: {
    "1": 5.95,
-   "3": 4.95,
   },
   imagen: "assets/img/productos/Imagen726.jpeg",
-  stock: 5
+  stock: 2
 },
                        {
   nombre: "5954CARRUSEL MUSICAL",
@@ -2689,16 +2666,6 @@ const productos = [
   stock: 1
 },
   {
-  nombre: "6024LIP GLOSS DUPE DIOR",
-  categoria: "Belleza / Cosmética",
-  descripcion: "Dale a tus labios un brillo radiante, efecto jugoso e hidratación irresistible. Fórmula nutritiva y acabado espectacular, ¡luce unos labios hermosos a menor precio! Tono al azar.",
-  precios: {
-   "1": 5.95,
-     },
-  imagen: "assets/img/productos/Imagen790.jpeg",
-  stock: 2
-},
-  {
   nombre: "6028BOLSA DE REGALO TRANSPARENTE",
   categoria: "Decoración / Fiesta",
   descripcion: "Elegante, práctica y resistente, ideal para presentar tus regalos con estilo. Perfecta para detalles y ocasiones especiales. Medida: 18 × 26 × 8 cm. Material: PVC transparente",
@@ -2930,17 +2897,6 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen857.jpeg",
   stock: 10
-},
-             {
-  nombre: "6119JUEGO DE 3 PARES DE ARETES + 1 COLLAR",
-  categoria: "Accesorios",
-  descripcion: "Diseños tiernos y variados que combinan perfecto para cualquier ocasión. ¡Un detalle lindo y especial para regalar a las pequeñas!",
-  precios: {
-   "1": 4.95,
-   "3": 2.85,
-     },
-  imagen: "assets/img/productos/Imagen858.jpeg",
-  stock: 3
 },
              {
   nombre: "6120SET DE 10 VASOS NAVIDEÑOS",
@@ -3282,7 +3238,7 @@ const productos = [
    "6": 4.25,
      },
   imagen: "assets/img/productos/Imagen904.png",
-  stock: 9
+  stock: 6
 },
           {
   nombre: "6181GNOMO NAVIDEÑO COLGANTE",
@@ -3583,7 +3539,7 @@ const productos = [
    "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen944.jpeg",
-  stock: 5
+  stock: 3
 },
                  {
   nombre: "6240BRAZALETE BOHEMIO",
@@ -3718,11 +3674,9 @@ const productos = [
   descripcion: "Luce una mirada espectacular con 10 tonos combinables, acabados mate y brillantes, perfectos para crear looks naturales o glamorosos. Tonos al azar.",
   precios: {
    "1": 5.95,
-   "3": 4.85,
-   "6": 4.55,
      },
   imagen: "assets/img/productos/Imagen961.jpeg",
-  stock: 7
+  stock: 1
 },
                            {
   nombre: "6275SET DE 5 LAPICEROS DE COLORES",
