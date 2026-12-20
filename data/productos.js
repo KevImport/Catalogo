@@ -988,7 +988,7 @@ const productos = [
    "3": 3.55,
   },
   imagen: "assets/img/productos/Imagen321.jpeg",
-  stock: 11
+  stock: 10
 },
   {
   nombre: "5331DOMINÓ CLÁSICO",
