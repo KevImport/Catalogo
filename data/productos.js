@@ -1176,16 +1176,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen389.jpeg",
   stock: 1
 },
-  {
-  nombre: "5424PARLANTE BLUETOOTH PORTÁTIL",
-  categoria: "Electrónica / Gadgets",
-  descripcion: "Sonido potente para disfrutar tu música al máximo. Conexión inalámbrica compatible con celulares y más dispositivos. Compactos, ligeros y perfectos para llevar a todas partes.",
-  precios: {
-   "1": 9.95,
-     },
-  imagen: "assets/img/productos/Imagen393.jpeg",
-  stock: 1
-},
            {
   nombre: "5426ORGANIZADOR DE ROPA",
   categoria: "Hogar / Cocina",
@@ -4310,17 +4300,7 @@ const productos = [
   imagen: "assets/img/Imagen1041.jpeg",
   stock: 18
 },
-                        {
-  nombre: "6375SET DE 48 PLUMONES ACRÍLICOS",
-  categoria: "Escolar / Papelería",
-  descripcion: "Dale vida a tus creaciones con 48 colores intensos y excelente cobertura, ideales para pintar sobre múltiples superficies.",
-  precios: {
-   "1": 18.90,
-     },
-  imagen: "assets/img/Imagen1042.jpeg",
-  stock: 7
-},
-                     {
+                      {
   nombre: "6378MINI MOPA PLEGABLE",
   categoria: "Hogar / Cocina",
   descripcion: "¡Limpia al instante, es compacta y súper práctica para tu hogar!",
