@@ -3467,16 +3467,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen933.jpeg",
   stock: 3
 },
-             {
-  nombre: "6226CORRAL HEXAGONAL",
-  categoria: "Artículos para bebés",
-  descripcion: "Espacio amplio y seguro para que tu pequeño juegue y se divierta cómodamente. Ideal para mantener sus juguetes y su área de juego organizados. Colores: Rojo y celeste.",
-  precios: {
-   "1": 49.90,
-     },
-  imagen: "assets/img/productos/Imagen934.jpeg",
-  stock: 2
-},
               {
   nombre: "6212SET LONCHERA CHERRY",
   categoria: "Hogar / Cocina",
@@ -4368,6 +4358,16 @@ const productos = [
    "1": 39.90,
      },
   imagen: "assets/img/Imagen1047.jpeg",
+  stock: 2
+},
+ {
+  nombre: "6360CONTENEDOR CON 48 CARRITOS",
+  categoria: "Juguetes",
+  descripcion: "¡Diversión sobre ruedas! Incluye 48 carritos en un contenedor para guardar, organizar y llevarlos a todas partes.",
+  precios: {
+   "1": 35.90,
+     },
+  imagen: "assets/img/productos/Imagen1029.jpeg",
   stock: 2
 },
   ];
