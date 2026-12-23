@@ -3625,7 +3625,7 @@ const productos = [
    "1": 21.90,
      },
   imagen: "assets/img/productos/Imagen958.jpeg",
-  stock: 3
+  stock: 2
 },
                    {
   nombre: "6264COLONIA PARA NIÑOS T-REX POWER",
@@ -4338,16 +4338,6 @@ const productos = [
    "1": 39.90,
      },
   imagen: "assets/img/Imagen1047.jpeg",
-  stock: 2
-},
- {
-  nombre: "6360CONTENEDOR CON 48 CARRITOS",
-  categoria: "Juguetes",
-  descripcion: "¡Diversión sobre ruedas! Incluye 48 carritos en un contenedor para guardar, organizar y llevarlos a todas partes.",
-  precios: {
-   "1": 35.90,
-     },
-  imagen: "assets/img/productos/Imagen1029.jpeg",
   stock: 2
 },
   ];
