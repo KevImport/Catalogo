@@ -22,24 +22,12 @@ const productos = [
   stock: 2
 },
 {
-  nombre: "4955CHUPA PANZA",
-  categoria: "Higiene / Cuidado Personal",
-  descripcion: "¡Reduce medidas al instante! Este gel reafirmante ayuda a tonificar la zona abdominal y estilizar tu figura.",
-  precios: {
-    "1": 9.90,
-    "2": 8.90,
-  },
-  imagen: "assets/img/productos/Imagen31.jpg",
-  stock: 2
-},
-{
   nombre: "4884TAPETE CAPYBARA",
   categoria: "Hogar / Cocina",
   descripcion: "Dale estilo a tu entrada con este adorable tapete de capibara. Suave, resistente y antideslizante.",
   precios: {
-    "1": 4.95,
-    "3": 3.55,
-    "6": 3.25,
+    "1": 3.00,
+    "3": 2.00,
   },
   imagen: "assets/img/productos/Imagen38.jpg",
   stock: 11
@@ -110,7 +98,7 @@ const productos = [
     "6": 2.55,
   },
   imagen: "assets/img/productos/Imagen62.jpg",
-  stock: 19
+  stock: 12
 },
 {
   nombre: "4445JABONERA DE LUJO",
@@ -118,32 +106,9 @@ const productos = [
   descripcion: "Un toque elegante en tu baño. Jabonera resistente con diseño moderno, ideal para el hogar u oficina.",
   precios: {
     "1": 4.90,
-    "3": 3.50,
   },
   imagen: "assets/img/productos/Imagen64.jpg",
-  stock: 2
-},
-{
-  nombre: "4383MUÑEQUITO PARA CELULAR",
-  categoria: "Electrónica / Gadgets",
-  descripcion: "¡Diversión en miniatura! Soporte decorativo para celular con diseño de muñequito. Práctico y adorable.",
-  precios: {
-    "1": 5.80,
-    "2": 3.80,
-  },
-  imagen: "assets/img/productos/Imagen66.jpg",
- stock: 2
-},
-{
-  nombre: "4183LENTES DE SOL 2025",
-  categoria: "Accesorios",
-  descripcion: "Protección y estilo moderno. Lentes de sol con diseño actual, perfectos para cualquier ocasión.",
-  precios: {
-    "1": 6.00,
-    "3": 4.90,
-  },
-  imagen: "assets/img/productos/Imagen74.jpg",
-  stock: 3
+  stock: 1
 },
 {
   nombre: "4175FORRO NAVIDEÑO PARA SILLA",
@@ -171,19 +136,18 @@ const productos = [
   categoria: "Hogar / Cocina",
   descripcion: "Herramienta precisa para bricolaje. Corta fácilmente vidrio o cerámica con precisión profesional.",
   precios: {
-    "1": 19.90,
+    "1": 14.90,
   },
   imagen: "assets/img/productos/Imagen81.jpg",
-  stock: 2
+  stock: 1
 },
 {
   nombre: "3930SET DE 6 INDIVIDUALES + 6 POSAVASOS NAVIDEÑOS",
   categoria: "Navidad / Regalos",
   descripcion: "Dale un toque navideño a tu mesa con este set decorativo. Incluye 6 individuales y 6 posavasos con diseños festivos.",
   precios: {
-    "1": 4.90,
-    "3": 3.20,
-    "6": 2.90,
+    "1": 3.90,
+    "3": 2.50,
   },
   imagen: "assets/img/productos/Imagen84.jpg",
   stock: 6
@@ -193,30 +157,18 @@ const productos = [
   categoria: "Hogar / Cocina",
   descripcion: "Tomatodo con diseños cartoon llamativos, perfecto para niños o fans de personajes animados.",
   precios: {
-    "1": 8.00,
-    "3": 6.90,
+    "1": 5.90,
   },
   imagen: "assets/img/productos/Imagen86.jpg",
   stock: 3
-},
-{
-  nombre: "3648EMBUDO CREMERO",
-  categoria: "Hogar / Cocina",
-  descripcion: "Embudo práctico y compacto ideal para servir cremas, líquidos o salsas sin derrames.",
-  precios: {
-    "1": 3.90,
-    "3": 2.60,
-  },
-  imagen: "assets/img/productos/Imagen87.jpg",
-  stock: 4
 },
 {
   nombre: "3613CAJA DE JOYERÍA",
   categoria: "Organización / Almacenamiento",
   descripcion: "Organiza tus joyas con estilo. Caja transparente con compartimentos para mantener todo a la vista y ordenado.",
   precios: {
-    "1": 6.00,
-    "3": 4.90,
+    "1": 4.00,
+    "3": 3.90,
   },
   imagen: "assets/img/productos/Imagen88.jpeg",
  stock: 6
@@ -226,13 +178,11 @@ const productos = [
   categoria: "Accesorios",
   descripcion: "Añade estilo y color a tu outfit con esta pañoleta versátil. Ideal para el cuello, el cabello o como accesorio de bolso.",
   precios: {
-    "1": 3.90,
-    "3": 2.10,
-    "6": 1.80,
-    "12": 1.50,
+    "1": 2.90,
+    "3": 1.95,
   },
   imagen: "assets/img/productos/Imagen91.jpg",
-  stock: 12
+  stock: 3
 },
 {
   nombre: "3054AVE DE EQUILIBRIO",
@@ -249,7 +199,7 @@ const productos = [
   categoria: "Juguetes",
   descripcion: "Divertido juguete educativo que ayuda a desarrollar la coordinación y el equilibrio en los más pequeños.",
   precios: {
-    "1": 10.90,
+    "1": 7.90,
   },
   imagen: "assets/img/productos/Imagen96.jpg",
   stock: 2
@@ -273,38 +223,18 @@ const productos = [
     "3": 2.90,
   },
   imagen: "assets/img/productos/Imagen99.jpg",
-  stock: 25
-},
-{
-  nombre: "2943MINI FREGONA",
-  categoria: "Hogar / Cocina",
-  descripcion: "Compacta y funcional, esta mini fregona es ideal para limpiezas rápidas en espacios reducidos.",
-  precios: {
-    "1": 4.90,
-  },
-  imagen: "assets/img/productos/Imagen100.jpg",
-  stock: 6
-},
-{
-  nombre: "2819SET DE 6 VASOS NAVIDEÑOS",
-  categoria: "Navidad / Regalos",
-  descripcion: "Vasos con diseños festivos para darle alegría a tus celebraciones navideñas. ¡Ideal para compartir!",
-  precios: {
-    "1": 9.90,
-  },
-  imagen: "assets/img/productos/Imagen102.jpg",
-  stock: 2
+  stock: 12
 },
 {
   nombre: "2803PEGATINA DE TATUAJE",
   categoria: "Belleza / Cosmética",
   descripcion: "Pegatinas de tatuaje temporales para lucir diseños únicos sin compromiso. Fáciles de aplicar y remover.",
   precios: {
-    "1": 4.90,
-    "3": 3.90,
+    "1": 2.90,
+    "3": 1.90,
   },
   imagen: "assets/img/productos/Imagen103.jpg",
-  stock: 22
+  stock: 12
 },
 {
   nombre: "2802VASO DE BEBIDA REFRIGERANTE",
@@ -331,7 +261,7 @@ const productos = [
   categoria: "Hogar / Cocina",
   descripcion: "Liga multiuso con cierre resistente. Ideal para sujetar cables, bolsas o accesorios personales.",
   precios: {
-    "5": 1.20,
+    "5": 0.9+--0,
   },
   imagen: "assets/img/productos/Imagen108.jpg",
   stock: 36
@@ -375,14 +305,14 @@ const productos = [
     "3": 3.80,
   },
   imagen: "assets/img/productos/Imagen114.jpg",
-  stock: 28
+  stock: 12
 },
 {
   nombre: "2421PAQUETE DE BOLSAS TERMORETRACTIL",
   categoria: "Organización / Almacenamiento",
   descripcion: "Bolsas que se ajustan al contenido con calor, ideales para embalaje seguro, ordenado y profesional.",
   precios: {
-    "1": 24.90,
+    "1": 19.90,
   },
   imagen: "assets/img/productos/Imagen116.jpg",
   stock: 1
@@ -406,26 +336,6 @@ const productos = [
   },
   imagen: "assets/img/productos/Imagen118.jpg",
   stock: 6
-},
-{
-  nombre: "1411CUCHARA MEZCLADORA",
-  categoria: "Hogar / Cocina",
-  descripcion: "Práctica cuchara ideal para remover bebidas, jugos o mezclas de cocina. Útil y resistente para el uso diario.",
-  precios: {
-    "1": 3.90,
-  },
-  imagen: "assets/img/productos/Imagen119.jpg",
-  stock: 6
-},
-{
-  nombre: "1261EXPRIMIDOR DE ZUMO",
-  categoria: "Hogar / Cocina",
-  descripcion: "Extrae jugo de tus frutas favoritas fácilmente. Diseño ergonómico y funcional para un exprimido sin esfuerzo.",
-  precios: {
-    "1": 4.90,
-  },
-  imagen: "assets/img/productos/Imagen120.jpg",
-  stock: 9
 },
 {
   nombre: "2415CAJA CUADRADA",
@@ -452,16 +362,6 @@ const productos = [
   stock: 60
 },
 {
-  nombre: "2331RETARDANTE",
-  categoria: "Higiene / Cuidado Personal",
-  descripcion: "Producto especial para prolongar el momento íntimo. Uso discreto, cómodo y efectivo.",
-  precios: {
-    "1": 10.50,
-  },
-  imagen: "assets/img/productos/Imagen125.jpg",
-  stock: 15
-},
-{
   nombre: "4992COLET BASE GRANDE",
   categoria: "Accesorios",
   descripcion: "Elástico resistente de gran tamaño, ideal para recoger cabello abundante con firmeza y comodidad.",
@@ -470,17 +370,7 @@ const productos = [
     "3": 1.85, 
   },
   imagen: "assets/img/productos/Imagen128.jpg",
-  stock: 5
-},
-{
-  nombre: "4885DELINEADOR 2 EN 1",
-  categoria: "Belleza / Cosmética",
-  descripcion: "Delineador doble función con punta precisa y otro extremo para difuminar. Perfecto para crear looks intensos y definidos.",
-  precios: {
-    "1": 4.95,
-  },
-  imagen: "assets/img/productos/Imagen138.jpg",
-  stock: 1
+  stock: 3
 },
 {
   nombre: "4812ALMOHADILLAS DE DESCANSO",
@@ -500,7 +390,6 @@ const productos = [
   precios: {
     "1": 4.95,
     "3": 3.95,
-    "6": 3.65,
   },
   imagen: "assets/img/productos/Imagen146.jpg",
   stock: 3
@@ -528,26 +417,6 @@ const productos = [
   stock: 2
 },
 {
-  nombre: "5031SET DE 7 TEMPERAS + PALETA Y PINCEL",
-  categoria: "Escolar / Papelería",
-  descripcion: "Kit de pintura ideal para pequeños artistas. Incluye 7 témperas, paleta y pincel para crear sin límites.",
-  precios: {
-    "1": 5.95,
-  },
-  imagen: "assets/img/productos/Imagen156.jpg",
-  stock: 2
-},
-{
-  nombre: "4650GUILLOTINA SANRIO / CAPIBARA",
-  categoria: "Escolar / Papelería",
-  descripcion: "Guillotina temática para papel con diseño divertido de Sanrio o Capibara. Ideal para proyectos escolares o de oficina.",
-  precios: {
-    "1": 15.90,
-  },
-  imagen: "assets/img/productos/Imagen160.jpg",
-  stock: 1
-},
-{
   nombre: "4633ESPIRÓGRAFO",
   categoria: "Escolar / Papelería",
   descripcion: "Herramienta creativa para dibujar patrones y espirales únicos. Ideal para estimular la imaginación y precisión.",
@@ -557,7 +426,7 @@ const productos = [
     "12": 1.65,
   },
   imagen: "assets/img/productos/Imagen161.jpg",
-  stock: 29
+  stock: 12
 },
 {
   nombre: "4303PACK DE 6 LAPICEROS ARCO IRIS",
@@ -568,19 +437,18 @@ const productos = [
     "3": 3.50,
   },
   imagen: "assets/img/productos/Imagen168.jpg",
-  stock: 4
+  stock: 3
 },
 {
   nombre: "4293CINTA FRÁGIL",
   categoria: "Organización / Almacenamiento",
   descripcion: "Cinta adhesiva con mensaje 'Frágil' para el cuidado de tus paquetes. Esencial en envíos y mudanzas.",
   precios: {
-    "1": 4.50,
-    "3": 3.10,
-    "6": 2.80,
+    "1": 3.95,
+    "3": 2.95,
   },
   imagen: "assets/img/productos/Imagen169.jpg",
-  stock: 12
+  stock: 9
 },
 {
   nombre: "5061PAQUETE DE 100 CAÑITAS FLEXIBLES",
@@ -624,7 +492,7 @@ const productos = [
     "3": 2.95,
  },
   imagen: "assets/img/productos/Imagen185.jpeg",
-  stock: 6
+  stock: 3
 },
 {
   nombre: "5079BANDEJA ARAÑA",
@@ -657,7 +525,7 @@ const productos = [
     "1": 6.95,
  },
   imagen: "assets/img/productos/Imagen198.jpeg",
-  stock: 2
+  stock: 1
 },
 {
   nombre: "5110BOLSA DE 25 GANCHOS PERNO",
@@ -667,7 +535,7 @@ const productos = [
     "1": 7.95,
  },
   imagen: "assets/img/productos/Imagen201.jpeg",
-  stock: 3
+  stock: 2
 },
  {
   nombre: "5115CARTUCHERA CON CALCULADORA",
@@ -775,20 +643,10 @@ const productos = [
   categoria: "Decoración / Fiesta",
   descripcion: "Mini bolsitas reutilizables. Diseños tiernos y coloridos. Perfectas para snacks, dulces o cositas pequeñas. Prácticas y adorables para el día a día.",
   precios: {
-    "1": 8.95,
+    "1": 6.95,
  },
   imagen: "assets/img/productos/Imagen230.jpeg",
   stock: 4
-},
- {
-  nombre: "5174LUCES ESPACIAL",
-  categoria: "Hogar / Cocina",
-  descripcion: "Lámpara Proyector Estrellado. Proyección giratoria de luna y estrellas. Recargable por USB. Ideal para decoración y noches relajantes. Perfecta para dormitorio, sala o regalo especial.",
-  precios: {
-    "1": 5.40,
- },
-  imagen: "assets/img/productos/Imagen232.jpeg",
-  stock: 1
 },
 {
   nombre: "5215ESENCIA ESPIRITUAL PARA HUMIFICADOR DE 10ML",
@@ -799,7 +657,7 @@ const productos = [
    "3": 3.95,
  },
   imagen: "assets/img/productos/Imagen247.jpeg",
-  stock: 4
+  stock: 3
 },
   {
   nombre: "5219COLGADOR DE PANTALONES",
@@ -818,10 +676,9 @@ const productos = [
   descripcion: "Transforma la forma de preparar y servir hielo en casa. Con caja para mantener el hielo fresco. Con pala para servir fácil y con estilo.",
   precios: {
    "1": 6.95,
-   "3": 5.95,
  },
   imagen: "assets/img/productos/Imagen256.jpeg",
-  stock: 4
+  stock: 1
 },
   {
   nombre: "5246BOLSA DE REGALO NAVIDEÑA – 32 x 26 x 10 CM",
