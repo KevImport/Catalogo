@@ -3101,16 +3101,6 @@ const productos = [
             
 },
           {
-  nombre: "6182SHAMPOO DE ROMERO",
-  categoria: "Higiene / Cuidado Personal",
-  descripcion: "Estimula el crecimiento: Fórmula enriquecida con romero que promueve un cabello más fuerte y voluminoso. Fortalece y nutre: Aporta nutrientes esenciales para revitalizar y mejorar la salud de tu cabello. Reduce la caída: Combate la caída excesiva y mejora la resistencia de tu cabello. Capacidad: 1100ML",
-  precios: {
-   "1": 8.95,
-     },
-  imagen: "assets/img/productos/Imagen906.jpeg",
-  stock: 2
-},
-          {
   nombre: "6183DESATORADOR DE TUBERÍAS",
   categoria: "Hogar / Cocina",
   descripcion: "¡Desatorador en polvo para tuberías! Disuelve grasa, cabello y residuos en minutos. Ideal para lavamanos, duchas y desagües.",
@@ -3134,7 +3124,7 @@ const productos = [
    "12": 1.75,
      },
   imagen: "assets/img/productos/Imagen810.jpeg",
-  stock: 24
+  stock: 12
 },
   {
   nombre: "6195DESINFECTANTE DE MANOS EN SPRAY",
@@ -3172,17 +3162,7 @@ const productos = [
   imagen: "assets/img/productos/Imagen912.jpeg",
   stock: 10
 },
-   {
-  nombre: "6198PORTAVELA FLOR",
-  categoria: "Hogar / Cocina",
-  descripcion: "Elegante diseño de flor de loto, ideal para dar un toque delicado y sofisticado a tus espacios. Perfecto para velas de té o como decoración, creando un ambiente cálido y armonioso.",
-  precios: {
-   "1": 5.95,
-     },
-  imagen: "assets/img/productos/Imagen913.jpeg",
-  stock: 2
-},
-   {
+      {
   nombre: "6199CERA PARA CABELLO CON AROMAS FRUTALES",
   categoria: "Belleza / Cosmética",
   descripcion: "Ideal para peinar, moldear y dar estilo a tu cabello con deliciosos aromas frutales. Aroma al azar.",
@@ -3236,7 +3216,7 @@ const productos = [
    "6": 3.55,
      },
   imagen: "assets/img/productos/Imagen921.jpeg",
-  stock: 11
+  stock: 9
 },
        {
   nombre: "6207PACK DE 25 SOPORTES ADHESIVOS",
@@ -3246,7 +3226,7 @@ const productos = [
    "1": 8.95,
      },
   imagen: "assets/img/productos/Imagen922.jpeg",
-  stock: 10
+  stock: 6
 },
        {
   nombre: "6208MATIFICANTE MÁGICO",
@@ -3258,16 +3238,6 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen923.jpeg",
   stock: 15
-},
-       {
-  nombre: "6209PAPEL FOTOGRÁFICO A4",
-  categoria: "Escolar / Papelería",
-  descripcion: "Paquete de 100 hojas, ideal para imprimir fotos, imágenes y diseños a todo color. Perfecto para trabajos escolares, manualidades, proyectos y uso en casa u oficina.",
-  precios: {
-   "1": 15.90,
-     },
-  imagen: "assets/img/productos/Imagen924.jpeg",
-  stock: 1
 },
         {
   nombre: "6211ILUMINADOR EN PERLAS",
@@ -3373,10 +3343,9 @@ const productos = [
   descripcion: "Hermosos ganchitos de colores para crear peinados divertidos y darle un toque mágico al cabello de las pequeñas.",
   precios: {
    "1": 7.95,
-   "3": 6.95,
      },
   imagen: "assets/img/productos/Imagen944.jpeg",
-  stock: 3
+  stock: 2
 },
                  {
   nombre: "6240BRAZALETE BOHEMIO",
@@ -3406,7 +3375,7 @@ const productos = [
    "1": 4.95,
      },
   imagen: "assets/img/productos/Imagen950.jpeg",
-  stock: 4
+  stock: 3
 },
            {
   nombre: "6251COLADOR DE MALLA DE ALTA DENSIDAD",
@@ -3462,7 +3431,7 @@ const productos = [
    "12": 2.55,
      },
   imagen: "assets/img/productos/Imagen955.jpeg",
-  stock: 32
+  stock: 28
 },
                {
   nombre: "6260PACK DE 10 CINTAS MÉTRICAS",
@@ -3483,16 +3452,6 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen958.jpeg",
   stock: 2
-},
-                   {
-  nombre: "6264COLONIA PARA NIÑOS T-REX POWER",
-  categoria: "Higiene / Cuidado Personal",
-  descripcion: "¡Un aroma divertido para pequeños aventureros! Presentación de 50 ml, ideal para acompañarlos en cada aventura.",
-  precios: {
-   "1": 5.95,
-     },
-  imagen: "assets/img/productos/Imagen959.jpeg",
-  stock: 1
 },
                    {
   nombre: "6266ACEITE CAPILAR CON KERATINA Y ARGÁN – 30 ML",
@@ -3526,17 +3485,7 @@ const productos = [
    "12": 1.55,
      },
   imagen: "assets/img/productos/Imagen964.jpeg",
-  stock: 18
-},
-                         {
-  nombre: "6276SET DE 6 MARCADORES JUMBO TRIANGULARES",
-  categoria: "Escolar / Papelería",
-  descripcion: "¡Colores que dan vida a tu creatividad! Ideales para dibujar, colorear y realizar hermosas creaciones con su diseño triangular fácil de sujetar.",
-  precios: {
-   "1": 4.95,
-     },
-  imagen: "assets/img/productos/Imagen965.jpeg",
-  stock: 2
+  stock: 12
 },
                            {
   nombre: "6277PASTILLERO DE 2 COMPARTIMIENTOS CON CORTADOR",
@@ -3548,16 +3497,6 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen966.jpeg",
   stock: 4
-},
-                             {
-  nombre: "6278CINTA IMPERMEABLE ANTIMOHO",
-  categoria: "Hogar / Cocina",
-  descripcion: "Sella y protege superficies contra la humedad y filtraciones. Evita la formación de moho en baños, cocinas y lavaderos. Fácil de instalar. Resistente para una protección duradera. Color al azar.",
-  precios: {
-   "1": 4.95,
-     },
-  imagen: "assets/img/productos/Imagen967.jpeg",
-  stock: 2
 },
                                {
   nombre: "6280ALMOHADILLA PARA MASCOTAS",
@@ -3587,7 +3526,7 @@ const productos = [
    "1": 13.90,
      },
   imagen: "assets/img/productos/Imagen971.jpeg",
-  stock: 7
+  stock: 3
 },
                                  {
   nombre: "6286JUGUETE MINI TOCADOR",
@@ -3597,7 +3536,7 @@ const productos = [
    "1": 25.90,
      },
   imagen: "assets/img/productos/Imagen972.jpeg",
-  stock: 6
+  stock: 5
 },
                                  {
   nombre: "6287JUEGO DE MESA ¿QUIÉN ES?",
@@ -3607,29 +3546,7 @@ const productos = [
    "1": 13.90,
      },
   imagen: "assets/img/productos/Imagen973.jpeg",
-  stock: 14
-},
-                                {
-  nombre: "6291SQUISHY DUMPLING",
-  categoria: "Juguetes",
-  descripcion: "Divertido squishy de 8.5 cm, suave y adorable, ideal para aliviar el estrés y coleccionar en sus lindos colores.",
-  precios: {
-   "1": 5.95,
-   "3": 4.95,
-     },
-  imagen: "assets/img/productos/Imagen977.jpeg",
-  stock: 5
-},
-                                    {
-  nombre: "6292REPELENTE ESPIRAL",
-  categoria: "Hogar / Cocina",
-  descripcion: "Disfruta de ambientes libres de mosquitos con su agradable aroma a lavanda. Cada espiral ofrece hasta 8 horas de protección y comienza a actuar en aprox. 2 minutos. Caja con 5 espirales dobles.",
-  precios: {
-   "1": 2.95,
-   "3": 1.95,
-       },
-  imagen: "assets/img/productos/Imagen978.jpeg",
-  stock: 7
+  stock: 9
 },
                                       {
   nombre: "6293SILLA PLEGABLE",
@@ -3662,7 +3579,7 @@ const productos = [
    "12": 3.55,
      },
   imagen: "assets/img/productos/Imagen983.jpeg",
-  stock: 16
+  stock: 10
 },
                                           {
   nombre: "6303PAQUETE DE 1280 PAÑUELOS DESECHABLES",
@@ -3679,11 +3596,12 @@ const productos = [
   categoria: "Juguetes",
   descripcion: "¡Diviértete con esta increíble camioneta Tesla! Con luces LED de colores, efecto de humo y un diseño futurista que encantará a los pequeños.",
   precios: {
-   "1": 25.90,
+   "1": 19.90,
      },
   imagen: "assets/img/productos/Imagen994.jpeg",
-  stock: 5
+  stock: 2
 },
+ 
                                              {
   nombre: "6306MANTEL ROJO NAVIDEÑO 150 × 250cm",
   categoria: "Navidad",
@@ -3712,7 +3630,7 @@ const productos = [
    "1": 9.95,
      },
   imagen: "assets/img/productos/Imagen988.jpeg",
-  stock: 7
+  stock: 4
 },
               {
   nombre: "6311LIMPIADOR DE LAVADORA",
@@ -3747,7 +3665,7 @@ const productos = [
    "6": 8.55,
      },
   imagen: "assets/img/productos/Imagen993.jpeg",
-  stock: 11
+  stock: 5
 }, 
                    {
   nombre: "6318LLAVERO DE LA SUERTE",
@@ -3802,7 +3720,7 @@ const productos = [
    "1": 27.90,
      },
   imagen: "assets/img/productos/Imagen1001.jpeg",
-  stock: 8
+  stock: 4
 }, 
                      {
   nombre: "6326COLLAR DE GRADUACIÓN",
@@ -3815,16 +3733,6 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen1002.jpeg",
   stock: 8
-}, 
-                     {
-  nombre: "6330JUEGO DE MEMORIA",
-  categoria: "Hogar / Cocina",
-  descripcion: "¡Pon a prueba tu rapidez mental y memoria! Incluye ruleta de letras y tarjetas para divertirse en familia.",
-  precios: {
-   "1": 15.95,
-     },
-  imagen: "assets/img/productos/Imagen1004.jpeg",
-  stock: 1
 }, 
                      {
   nombre: "6331GLOBO FELIZ NAVIDAD",
@@ -3856,7 +3764,7 @@ const productos = [
    "1": 13.90,
      },
   imagen: "assets/img/productos/Imagen1007.jpeg",
-  stock: 7
+  stock: 4
 }, 
                        {
   nombre: "6334METRALLETA DE HIDROGEL CON LÁSER",
@@ -3866,7 +3774,7 @@ const productos = [
    "1": 26.90,
      },
   imagen: "assets/img/productos/Imagen1008.jpeg",
-  stock: 9
+  stock: 5
 }, 
                          {
   nombre: "6337COBERTOR NAVIDEÑO PARA LICUADORA",
@@ -3887,7 +3795,7 @@ const productos = [
    "1": 39.90,
      },
   imagen: "assets/img/productos/Imagen1012.jpeg",
-  stock: 21
+  stock: 6
 },
                          {
   nombre: "PELUCHE WINNIE POOH 80cm",
@@ -3920,7 +3828,7 @@ const productos = [
    "1": 18.95,
      },
   imagen: "assets/img/productos/Imagen1016.jpeg",
-  stock: 4
+  stock: 3
 },
                             {
   nombre: "6344ACNE PATCH - PARCHES PARA GRANITOS",
@@ -3934,16 +3842,6 @@ const productos = [
      },
   imagen: "assets/img/productos/Imagen1017.jpeg",
   stock: 67
-},
-                            {
-  nombre: "6345CARGADOR REDD 67W",
-  categoria: "Electrónica / Gadgets",
-  descripcion: "Cargador REDD de 67W y 6.20A, ideal para una carga rápida y eficiente de tus dispositivos compatibles.",
-  precios: {
-   "1": 9.90,
-     },
-  imagen: "assets/img/productos/Imagen1018.jpeg",
-  stock: 2
 },
                             {
   nombre: "6346MOLDE DE SILICONA",
@@ -3987,7 +3885,7 @@ const productos = [
    "1": 3.95,
      },
   imagen: "assets/img/productos/Imagen1022.jpeg",
-  stock: 10
+  stock: 8
 },
                               {
   nombre: "6350TABLET LCD 8.5 PARA DIBUJAR Y ESCRIBIR",
@@ -4000,7 +3898,7 @@ const productos = [
    "12": 3.55,
      },
   imagen: "assets/img/productos/Imagen1023.jpeg",
-  stock: 40
+  stock: 30
 },
                                   {
   nombre: "6355VISERA SPORT",
@@ -4015,16 +3913,6 @@ const productos = [
   imagen: "assets/img/productos/Imagen1027.jpeg",
   stock: 13
 },
-                                 {
-  nombre: "6356TOMACORRIENTE MULTIUSO",
-  categoria: "Electrónica / Gadgets",
-  descripcion: "¡Conecta varios dispositivos a la vez! Cuenta con entradas universales, 3 puertos USB, 1 Type-C, interruptor y cable de 2 metros.",
-  precios: {
-   "1": 9.50,
-     },
-  imagen: "assets/img/productos/Imagen1028.jpeg",
-  stock: 13
-},
                                    {
   nombre: "6361CONSOLA RETRO",
   categoria: "Juguetes",
@@ -4033,7 +3921,7 @@ const productos = [
    "1": 69.90,
      },
   imagen: "assets/img/productos/Imagen1030.jpeg",
-  stock: 4
+  stock: 1
 },
                                    {
   nombre: "6362MOSQUITERO NET PARA CAMA",
@@ -4088,7 +3976,7 @@ const productos = [
    "1": 19.90,
      },
   imagen: "assets/img/productos/Imagen1035.jpeg",
-  stock: 13
+  stock: 7
 },
                                      {
   nombre: "6369FILTRO PARA CAFÉ REUTILIZABLE",
@@ -4110,7 +3998,7 @@ const productos = [
    "1": 19.90,
      },
   imagen: "assets/img/Imagen1037.jpeg",
-  stock: 6
+  stock: 4
 },
                                      {
   nombre: "6371JUGUETE PLIM PLIM",
@@ -4120,17 +4008,17 @@ const productos = [
    "1": 22.90,
      },
   imagen: "assets/img/Imagen1038.jpeg",
-  stock: 3
+  stock: 2
 },
                                       {
   nombre: "6372CAJA DE 20 REPELENTES FLORESTA FAMILIAR",
   categoria: "Higiene / Cuidado Personal",
   descripcion: "Protección para toda la familia con DEET 7.5%. Con aloe vera, no graso y de larga duración.",
   precios: {
-   "1": 9.95,
+   "1": 12.90,
      },
   imagen: "assets/img/Imagen1039.jpeg",
-  stock: 2
+  stock: 1
 },
                                        {
   nombre: "6373ENCENDEDOR RECARGABLE DE COCINA",
@@ -4142,7 +4030,7 @@ const productos = [
    "6": 3.75,
      },
   imagen: "assets/img/Imagen1040.jpeg",
-  stock: 6
+  stock: 3
 },
                                        {
   nombre: "6374CUBETA PARA HIELO CON TAPA",
@@ -4165,7 +4053,7 @@ const productos = [
    "1": 2.50,
      },
   imagen: "assets/img/Imagen1043.png",
-  stock: 10
+  stock: 9
 },
                       {
   nombre: "6379LÁMPARA TÁCTIL ELEGANTE",
@@ -4185,7 +4073,7 @@ const productos = [
    "1": 25.90,
      },
   imagen: "assets/img/Imagen1046.jpeg",
-  stock: 5
+  stock: 2
 },
                        {
   nombre: "6382ESPADA ABRE PORTALES",
