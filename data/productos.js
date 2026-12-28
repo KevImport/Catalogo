@@ -261,7 +261,7 @@ const productos = [
   categoria: "Hogar / Cocina",
   descripcion: "Liga multiuso con cierre resistente. Ideal para sujetar cables, bolsas o accesorios personales.",
   precios: {
-    "5": 0.9+--0,
+    "1": 0.90,
   },
   imagen: "assets/img/productos/Imagen108.jpg",
   stock: 36
